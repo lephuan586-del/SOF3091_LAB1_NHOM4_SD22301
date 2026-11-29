@@ -50,6 +50,13 @@ public static class DriverFactory
             options.AddArgument($"--window-size={cfg.WindowWidth},{cfg.WindowHeight}");
         }
 
+        // Tren Linux CI (GitHub Actions), Chrome chay trong container can --no-sandbox va --disable-dev-shm-usage
+        if (IsCiEnvironment())
+        {
+            options.AddArgument("--no-sandbox");
+            options.AddArgument("--disable-dev-shm-usage");
+        }
+
         return options;
     }
 
@@ -81,6 +88,19 @@ public static class DriverFactory
             options.AddArgument($"--window-size={cfg.WindowWidth},{cfg.WindowHeight}");
         }
 
+        // Tren Linux CI (GitHub Actions), Chrome chay trong container can --no-sandbox va --disable-dev-shm-usage
+        if (IsCiEnvironment())
+        {
+            options.AddArgument("--no-sandbox");
+            options.AddArgument("--disable-dev-shm-usage");
+        }
+
         return options;
+    }
+
+    private static bool IsCiEnvironment()
+    {
+        return string.Equals(Environment.GetEnvironmentVariable("CI"), "true", StringComparison.OrdinalIgnoreCase)
+            || string.Equals(Environment.GetEnvironmentVariable("GITHUB_ACTIONS"), "true", StringComparison.OrdinalIgnoreCase);
     }
 }

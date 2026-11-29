@@ -1,0 +1,48 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Restore dependencies
+        run: dotnet restore FirstTest.slnx
+
+      - name: Build
+        run: dotnet build FirstTest.slnx --no-restore -c Release
+
+      - name: Run tests
+        run: dotnet test FirstTest.slnx --no-build -c Release --filter "TestCategory!=Demo" --logger "trx;LogFileName=ketqua.trx" --logger "console;verbosity=normal" --results-directory ./ketqua
+
+      - name: Upload test results and failure screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results-${{ github.run_number }}
+          path: |
+            ketqua/
+            TestResults/
+          if-no-files-found: ignore
