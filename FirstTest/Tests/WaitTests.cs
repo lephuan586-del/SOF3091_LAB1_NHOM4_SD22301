@@ -1,5 +1,6 @@
 using FirstTests.Core;
 using FirstTests.Pages;
+using FirstTests.Utilities;
 using NUnit.Framework;
 
 namespace FirstTests.Tests;
@@ -10,7 +11,7 @@ public class WaitTests : BaseTest
     protected override string StartUrl => Config.TheInternetUrl;
 
     [Test]
-    [Category("Demo")]
+    [Category(Categories.Demo)]
     public void PartA_KhongWait_Rot()
     {
         var dynamicLoadingPage = new DynamicLoadingPage(Driver);
@@ -23,6 +24,7 @@ public class WaitTests : BaseTest
     }
 
     [Test]
+    [Category(Categories.Slow)]
     public void PartA_CoWait_Pass()
     {
         var dynamicLoadingPage = new DynamicLoadingPage(Driver);

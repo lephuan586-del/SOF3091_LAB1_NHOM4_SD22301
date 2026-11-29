@@ -2,11 +2,13 @@ using System.Text.RegularExpressions;
 using FirstTests.Core;
 using FirstTests.Data;
 using FirstTests.Pages;
+using FirstTests.Utilities;
 using NUnit.Framework;
 
 namespace FirstTests.Tests;
 
 [TestFixture]
+[Category(Categories.Login)]
 public class LoginTests : BaseTest
 {
     private LoginPage LoginPage => new LoginPage(Driver);
@@ -30,6 +32,11 @@ public class LoginTests : BaseTest
                 .SetName($"DangNhap_{i + 1:00}_{safeUsername}")
                 .SetDescription(user.GhiChu);
 
+            if (user.Username == "standard_user" && user.ThanhCong)
+            {
+                testCase.SetCategory(Categories.Smoke);
+            }
+
             yield return testCase;
         }
     }
@@ -44,6 +51,8 @@ public class LoginTests : BaseTest
     }
 
     [Test]
+    [Category(Categories.Inventory)]
+    [Category(Categories.Smoke)]
     public void CollectProducts_PrintsAndAssertsDetails()
     {
         var inventoryPage = LoginPage.MoTrang().DangNhap("standard_user", "secret_sauce");

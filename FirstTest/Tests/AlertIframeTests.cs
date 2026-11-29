@@ -1,10 +1,12 @@
 using FirstTests.Core;
 using FirstTests.Pages;
+using FirstTests.Utilities;
 using NUnit.Framework;
 
 namespace FirstTests.Tests;
 
 [TestFixture]
+[Category(Categories.Alerts)]
 public class AlertIframeTests : BaseTest
 {
     protected override string StartUrl => Config.TheInternetUrl;

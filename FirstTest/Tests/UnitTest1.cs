@@ -1,10 +1,12 @@
 using FirstTests.Core;
 using FirstTests.Pages;
+using FirstTests.Utilities;
 using NUnit.Framework;
 
 namespace FirstTests.Tests;
 
 [TestFixture]
+[Category(Categories.Example)]
 public class Tests : BaseTest
 {
     protected override string StartUrl => Config.ExampleUrl;

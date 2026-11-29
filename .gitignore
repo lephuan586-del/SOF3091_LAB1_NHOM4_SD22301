@@ -34,6 +34,8 @@ bld/
 [Oo]bj/
 [Ll]og/
 [Ll]ogs/
+!logs/
+!logs/nhat-ky-lab6.txt
 
 # Visual Studio 2015/2017 cache/options directory
 .vs/
