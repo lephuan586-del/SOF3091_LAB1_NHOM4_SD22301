@@ -16,6 +16,8 @@ public class InventoryPage : BasePage
     private readonly By danhSachTheGia = By.CssSelector(".inventory_item_price");
     private readonly By badgeGioHang = By.CssSelector("[data-test='shopping-cart-badge']");
     private readonly By nutMoGioHang = By.CssSelector("[data-test='shopping-cart-link']");
+    private readonly By nutMenu = By.Id("react-burger-menu-btn");
+    private readonly By linkDangXuat = By.Id("logout_sidebar_link");
 
     public InventoryPage(IWebDriver driver) : base(driver)
     {
@@ -118,5 +120,17 @@ public class InventoryPage : BasePage
         var link = Tim(nutMoGioHang);
         ((IJavaScriptExecutor)driver).ExecuteScript("arguments[0].click();", link);
         return new CartPage(driver);
+    }
+
+    /// <summary>
+    /// Mở menu điều hướng và nhấn Đăng xuất để quay về LoginPage.
+    /// </summary>
+    public LoginPage DangXuat()
+    {
+        var menuBtn = Tim(nutMenu);
+        ((IJavaScriptExecutor)driver).ExecuteScript("arguments[0].click();", menuBtn);
+        var logoutLink = Tim(linkDangXuat);
+        ((IJavaScriptExecutor)driver).ExecuteScript("arguments[0].click();", logoutLink);
+        return new LoginPage(driver);
     }
 }

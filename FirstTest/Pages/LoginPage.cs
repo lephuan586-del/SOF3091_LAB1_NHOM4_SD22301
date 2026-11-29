@@ -63,4 +63,12 @@ public class LoginPage : BasePage
     {
         return Tim(hopThongBaoLoi).Text;
     }
+
+    /// <summary>
+    /// Kiểm tra trang đăng nhập đang hiển thị (nút đăng nhập xuất hiện).
+    /// </summary>
+    public bool DaHienThi()
+    {
+        return CoHienThi(nutDangNhap) && !driver.Url.Contains("inventory.html");
+    }
 }
