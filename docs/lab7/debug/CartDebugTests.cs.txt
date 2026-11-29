@@ -1,0 +1,45 @@
+using FirstTests.Core;
+using FirstTests.Pages;
+using NUnit.Framework;
+using OpenQA.Selenium;
+using OpenQA.Selenium.Support.UI;
+
+namespace FirstTests.Tests;
+
+[TestFixture]
+[Category("Debug")]
+public class CartDebugTests : BaseTest
+{
+    private IWebElement ChoVaTim(By locator)
+    {
+        var wait = new WebDriverWait(Driver, TimeSpan.FromSeconds(5));
+        return wait.Until(d => d.FindElement(locator));
+    }
+
+    private void BamNut(By locator)
+    {
+        var el = ChoVaTim(locator);
+        ((IJavaScriptExecutor)Driver).ExecuteScript("arguments[0].click();", el);
+    }
+
+    [Test]
+    public void ThanhToan_BoTrongZipCode_HienThiThongBaoLoi()
+    {
+        var inventoryPage = new LoginPage(Driver)
+            .MoTrang()
+            .DangNhap("standard_user", "secret_sauce");
+
+        inventoryPage.ThemSanPhamVaoGio("sauce-labs-backpack");
+        inventoryPage.MoGioHang();
+
+        BamNut(By.Id("checkout-btn"));
+
+        ChoVaTim(By.Id("first-name")).SendKeys("An");
+        ChoVaTim(By.Id("last-name")).SendKeys("Le");
+        BamNut(By.Id("continue"));
+
+        string thongBaoLoi = ChoVaTim(By.CssSelector("[data-test='error']")).Text;
+        Assert.That(thongBaoLoi, Is.EqualTo("Error: Zip Code is required"),
+            "Thông báo lỗi khi bỏ trống mã bưu điện không khớp kỳ vọng.");
+    }
+}
