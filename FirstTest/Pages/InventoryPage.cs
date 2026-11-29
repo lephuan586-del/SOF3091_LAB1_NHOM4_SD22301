@@ -14,6 +14,8 @@ public class InventoryPage : BasePage
     private readonly By giaItem = By.CssSelector("[data-test='inventory-item-price']");
     private readonly By hopChonSapXep = By.CssSelector("[data-test='product-sort-container']");
     private readonly By danhSachTheGia = By.CssSelector(".inventory_item_price");
+    private readonly By badgeGioHang = By.CssSelector("[data-test='shopping-cart-badge']");
+    private readonly By nutMoGioHang = By.CssSelector("[data-test='shopping-cart-link']");
 
     public InventoryPage(IWebDriver driver) : base(driver)
     {
@@ -88,5 +90,33 @@ public class InventoryPage : BasePage
         }
 
         return ketQua;
+    }
+
+    /// <summary>
+    /// Thêm sản phẩm vào giỏ hàng theo mã slug (ví dụ: "sauce-labs-backpack").
+    /// </summary>
+    public InventoryPage ThemSanPhamVaoGio(string slug)
+    {
+        var nutThem = Tim(By.Id($"add-to-cart-{slug}"));
+        ((IJavaScriptExecutor)driver).ExecuteScript("arguments[0].click();", nutThem);
+        return this;
+    }
+
+    /// <summary>
+    /// Lấy số lượng hiển thị trên badge biểu tượng giỏ hàng (trả về "0" nếu badge không hiển thị).
+    /// </summary>
+    public string LaySoLuongBadgeGioHang()
+    {
+        return CoHienThi(badgeGioHang) ? Tim(badgeGioHang).Text : "0";
+    }
+
+    /// <summary>
+    /// Nhấn vào biểu tượng giỏ hàng để chuyển sang trang CartPage.
+    /// </summary>
+    public CartPage MoGioHang()
+    {
+        var link = Tim(nutMoGioHang);
+        ((IJavaScriptExecutor)driver).ExecuteScript("arguments[0].click();", link);
+        return new CartPage(driver);
     }
 }
