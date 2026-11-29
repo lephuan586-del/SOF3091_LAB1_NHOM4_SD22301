@@ -844,3 +844,174 @@ Quá trình thẩm định được thực hiện bằng cách khởi chạy t�
    - *Nguyên nhân:* AI tổng quát hóa (generalization) sai lầm dựa trên dữ liệu huấn luyện phổ biến của các trang quản trị web (thường có tài khoản mặc định `admin/admin123`). Trên saucedemo, mọi tài khoản đều được định nghĩa cứng, không tồn tại role hay username `admin`.
 2. **Bộ số 6 (`user@example.com` / `password123` - Kỳ vọng: `true` / Thực tế: `false`):**  
    - *Nguyên nhân:* AI cho rằng form đăng nhập hỗ trợ định dạng Email và tự bịa ra một địa chỉ email hợp lệ. Trên thực tế, saucedemo không hỗ trợ xác thực qua Email và không cho phép đăng ký người dùng mới.
+
+
+---
+
+# Lab 6: Test Runner, Báo cáo, Logging & Chạy song song
+
+- Môn: Kiểm thử nâng cao (SOF3091)
+- Site thử nghiệm: [saucedemo.com](https://www.saucedemo.com)
+- Nhóm: Nhóm 4 - Lớp SD22301
+
+---
+
+## Phần A — Phân loại kiểm thử với `[Category]`
+
+Các hằng số phân loại được định nghĩa tập trung trong `FirstTest/Utilities/Categories.cs` (`Smoke`, `Login`, `Inventory`, `Slow`, `Alerts`, `Demo`, `Example`) để tránh sai chính tả khi gắn attribute.
+
+### Bảng thống kê số ca theo bộ lọc (Tổng: 20 ca)
+
+| Bộ lọc (`--filter`) | Số ca | Kết quả chạy thử (Headless=true) | Ghi chú |
+|:---|:---:|:---|:---|
+| Không lọc (toàn bộ) | 20 | 18 Passed, 2 Failed | 2 ca Failed là ca cố ý lỗi nhóm `Demo` (`PartD_CoY_Rot_DeChupAnh`, `PartA_KhongWait_Rot`) |
+| `Category=Smoke` | 2 | 2 Passed (7.31s) | `DangNhap_01_standard_user`, `CollectProducts_PrintsAndAssertsDetails` |
+| `Category=Login` | 11 | 11 Passed (39.05s) | 10 ca Data-Driven + `CollectProducts_PrintsAndAssertsDetails` |
+| `Category=Inventory` | 2 | 2 Passed (7.47s) | `CollectProducts_PrintsAndAssertsDetails`, `SortProducts_PriceLowToHigh_PricesAreSortedAscending` |
+| `Category!=Slow&Category!=Demo` | 17 | 17 Passed (1.13m) | Loại trừ ca chậm (`PartA_CoWait_Pass`) và 2 ca `Demo` |
+| `Category!=Slow` | 19 | — | Loại đúng 1 ca `Slow` (`PartA_CoWait_Pass`) |
+
+### Cách chạy theo Category
+```powershell
+dotnet test --filter "Category=Smoke" -l "console;verbosity=detailed"
+dotnet test --filter "Category!=Slow&Category!=Demo" -l "console;verbosity=detailed"
+```
+
+### Minh chứng Phần A
+- Bộ lọc `Category=Smoke`: ![Category Smoke](screenshots/category-smoke.png)
+- Bộ lọc loại trừ (`Category!=Slow`): ![Category loai tru](screenshots/category-loai-tru.png)
+
+---
+
+## Phần B — Logging trong `BaseTest`
+
+Lớp tĩnh `FirstTest/Utilities/Log.cs` ghi nhật ký qua `TestContext.Progress.WriteLine` theo định dạng thống nhất:
+`yyyy-MM-dd HH:mm:ss.fff [LEVEL] [Txx] <Thông điệp>` (kèm ID luồng `Environment.CurrentManagedThreadId` và `SessionId` của WebDriver trong `BaseTest.cs`). Các file test trong `Tests/` không tự gọi `Log.`.
+
+### Cách xem log chi tiết khi chạy test
+```powershell
+dotnet test --filter "Category=Login" -l "console;verbosity=detailed"
+```
+
+### Đoạn nhật ký mẫu thật (trích từ `logs/nhat-ky-lab6.txt`)
+```text
+2026-11-29 09:18:16.633 [INFO] [T14] BAT DAU: CollectProducts_PrintsAndAssertsDetails | Browser=chrome Headless=True SessionId=N/A
+2026-11-29 09:18:18.248 [INFO] [T14] KET QUA: OK - CollectProducts_PrintsAndAssertsDetails
+2026-11-29 09:18:20.240 [INFO] [T14] BAT DAU: DangNhap_01_standard_user | Browser=chrome Headless=True SessionId=N/A
+2026-11-29 09:18:21.498 [ERROR] [T14] KET QUA: ROT - DangNhap_01_standard_user |   Dang nhap voi Username: 'standard_user' | Ghi chu: 'Dang nhap thanh cong voi tai khoan tieu chuan' - Ket qua khong khop voi ky vong (False).
+2026-11-29 09:18:21.844 [ERROR] [T14] Anh loi: C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\TestResults\Screenshots\DangNhap_01_standard_user_20261129_091821_840_T14_3494.png
+```
+
+### Minh chứng Phần B
+- Nhật ký chạy test có cả ca `OK` và `[ERROR]`: ![Nhat ky Lab 6](screenshots/nhat-ky.png)
+
+---
+
+## Phần C — Báo cáo HTML từ file `.trx`
+
+### Lệnh tái tạo báo cáo
+```powershell
+# Bước 1: Chạy test và xuất file .trx
+dotnet test --logger "trx;LogFileName=ketqua.trx"
+
+# Bước 2: Chuyển .trx sang HTML (bật DOTNET_ROLL_FORWARD=Major do trxlog2html 1.0.4 build cho .NET 9)
+$env:DOTNET_ROLL_FORWARD = "Major"
+trxlog2html -i FirstTest\TestResults\ketqua.trx -o reports\ketqua.html
+```
+Hoặc chạy nhanh bằng script `.\run-report.ps1`. Báo cáo được lưu tại `reports/ketqua.html` (kèm `reports/ketqua.trx`).
+
+### Minh chứng Phần C
+- Báo cáo HTML hiển thị tổng số ca (20), đậu (18), rớt (2): ![Bao cao HTML](screenshots/bao-cao-html.png)
+
+---
+
+## Phần D — Chạy song song & Thread-Safety
+
+### Cấu hình
+- File `FirstTest/Core/ParallelSettings.cs`:
+  - `[assembly: Parallelizable(ParallelScope.Fixtures)]`
+  - `[assembly: LevelOfParallelism(4)]` — Chọn `N = 4` vì máy có 4 nhân CPU logic (`Environment.ProcessorCount = 4`, giới hạn tối đa 4).
+- File `sequential.runsettings`: ép `<NumberOfTestWorkers>1</NumberOfTestWorkers>` để chạy lại mốc tuần tự khi cần (`dotnet test --settings sequential.runsettings`).
+- Lưu ý: `FirstTest/Config/appsettings.json` đang đặt `"Headless": true` để tối ưu tốc độ khi chạy nhiều luồng; đổi lại `false` nếu muốn quan sát trình duyệt khi chạy 1 ca đơn lẻ.
+
+### Bảng so sánh thời gian (Headless = true, 20 ca)
+
+| Chế độ chạy | Lần 1 | Lần 2 | Lần 3 | Trung bình | Kết quả (Đậu / Rớt) | Hệ số tăng tốc |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|
+| **Tuần tự** (chưa bật song song) | 91.00s | 93.08s | — | **92.04s** | 18 Passed / 2 Failed (`Demo`) | 1.00x (mốc) |
+| **Song song (`ParallelScope.Fixtures`, N=4)** | 68.56s | 71.58s | 69.43s | **69.86s** | 18 Passed / 2 Failed (`Demo`) | **1.32x** |
+| **Thử nghiệm nâng cấp (`Children` trên `LoginTests` + `InstancePerTestCase`)** | 69.76s | 81.80s | 119.17s | **90.24s** | 18 Passed / 2 Failed (`Demo`) | 1.02x (không giữ) |
+
+> **Nhận xét nâng cấp `Children`:** Dù không có ca đỏ ngẫu nhiên nào, việc bật `ParallelScope.Children` trên `LoginTests` khiến nhiều tiến trình Chrome ngắn (2–4s/ca) khởi tạo/đóng đồng thời, gây tranh chấp CPU trên máy 4 nhân và làm thời gian trung bình chậm hơn (`90.24s` so với `69.86s`). Do đó framework giữ cấu hình `ParallelScope.Fixtures` ổn định và nhanh nhất.
+
+### Giải thích Thread-Safety
+1. `Driver` và `Config` trong `BaseTest` là field **instance** (không phải `static`), mỗi fixture/ca kiểm thử tự khởi tạo `IWebDriver` riêng trong `[SetUp]` và giải phóng hoàn toàn trong `[TearDown]`.
+2. Không có biến `static` có thể thay đổi nào được dùng chung giữa các luồng (`ConfigReader.Current` chỉ đọc qua `Lazy<TestConfig>`).
+3. `ScreenshotHelper` gắn thêm ID luồng và mã `GUID` vào tên file ảnh lỗi nên các luồng song song không bao giờ ghi đè ảnh của nhau.
+
+### Minh chứng Phần D
+- Thời gian chạy tuần tự: ![Thoi gian tuan tu](screenshots/thoi-gian-tuan-tu.png)
+- Thời gian chạy song song: ![Thoi gian song song](screenshots/thoi-gian-song-song.png)
+
+---
+
+## Phần E — AI sinh & thẩm định Assert (ô Zip/Postal Code)
+
+- **Công cụ AI sử dụng:** Google Gemini (Antigravity)
+- **Prompt nguyên văn:**
+  > "Hãy liệt kê các ca kiểm thử cho ô Zip/Postal Code ở trang checkout của website saucedemo.com, kèm câu Assert dạng NUnit (C# + Selenium), gồm cả ca biên."
+
+### Kết quả nguyên văn do AI sinh (lưu tại `docs/ai-zip-code-testcases.md`)
+```csharp
+// 1. Ca hợp lệ: Nhập mã bưu điện chuẩn 5 chữ số ("12345")
+driver.FindElement(By.Id("postal-code")).SendKeys("12345");
+driver.FindElement(By.Id("continue")).Click();
+Assert.That(driver.Url, Does.Contain("checkout-step-two.html"));
+
+// 2. Ca biên: Để trống ô Zip/Postal Code ("")
+driver.FindElement(By.Id("postal-code")).SendKeys("");
+driver.FindElement(By.Id("continue")).Click();
+var error = driver.FindElement(By.CssSelector("[data-test='error']")).Text;
+Assert.That(error, Is.EqualTo("Error: Postal Code is required"));
+
+// 3. Ca không hợp lệ: Nhập chữ cái ("abcde")
+driver.FindElement(By.Id("postal-code")).SendKeys("abcde");
+driver.FindElement(By.Id("continue")).Click();
+Assert.That(driver.FindElement(By.CssSelector("[data-test='error']")).Displayed, Is.True);
+Assert.That(driver.Url, Does.Not.Contain("checkout-step-two.html"));
+
+// 4. Ca không hợp lệ: Nhập ký tự đặc biệt ("12@34")
+driver.FindElement(By.Id("postal-code")).SendKeys("12@34");
+driver.FindElement(By.Id("continue")).Click();
+Assert.That(driver.FindElement(By.CssSelector("[data-test='error']")).Displayed, Is.True);
+
+// 5. Ca biên độ dài ngắn: Nhập ít hơn 5 ký tự ("12")
+driver.FindElement(By.Id("postal-code")).SendKeys("12");
+driver.FindElement(By.Id("continue")).Click();
+Assert.That(driver.FindElement(By.CssSelector("[data-test='error']")).Displayed, Is.True);
+
+// 6. Ca biên độ dài quá dài: Nhập chuỗi 15 chữ số ("123456789012345")
+driver.FindElement(By.Id("postal-code")).SendKeys("123456789012345");
+driver.FindElement(By.Id("continue")).Click();
+Assert.That(driver.FindElement(By.CssSelector("[data-test='error']")).Displayed, Is.True);
+
+// 7. Ca biên khoảng trắng: Chỉ nhập khoảng trắng ("   ")
+driver.FindElement(By.Id("postal-code")).SendKeys("   ");
+driver.FindElement(By.Id("continue")).Click();
+Assert.That(driver.FindElement(By.CssSelector("[data-test='error']")).Text, Is.EqualTo("Error: Postal Code is required"));
+```
+
+### Bảng thẩm định thực tế trên `saucedemo.com`
+
+| STT | Giá trị nhập | Kỳ vọng AI | Hành vi thực tế của `saucedemo.com` | Kết luận | Lý do |
+|:---:|:---|:---|:---|:---:|:---|
+| 1 | `"12345"` | Chuyển sang `checkout-step-two.html` | Chuyển sang `checkout-step-two.html`, không lỗi | **Dùng được** | Khớp hoàn toàn hành vi thực tế |
+| 2 | `""` (rỗng) | Báo lỗi `"Error: Postal Code is required"` | Ở lại `checkout-step-one.html`, hiện `"Error: Postal Code is required"` | **Dùng được** | Khớp thông báo lỗi thực tế |
+| 3 | `"abcde"` | Báo lỗi định dạng, không cho qua | Chuyển sang `checkout-step-two.html`, không báo lỗi | **KHÔNG dùng được** | `saucedemo.com` không kiểm tra định dạng số cho Zip Code |
+| 4 | `"12@34"` | Báo lỗi ký tự đặc biệt | Chuyển sang `checkout-step-two.html`, không báo lỗi | **KHÔNG dùng được** | Hệ thống không lọc ký tự đặc biệt |
+| 5 | `"12"` | Báo lỗi độ dài tối thiểu (< 5 ký tự) | Chuyển sang `checkout-step-two.html`, không báo lỗi | **KHÔNG dùng được** | Hệ thống không ràng buộc độ dài tối thiểu |
+| 6 | `"123456789012345"` | Báo lỗi vượt quá độ dài | Chuyển sang `checkout-step-two.html`, không báo lỗi | **KHÔNG dùng được** | Hệ thống không giới hạn `maxlength` hay kiểm tra độ dài tối đa |
+| 7 | `"   "` (3 dấu cách) | Coi là rỗng, báo `"Error: Postal Code is required"` | Chuyển sang `checkout-step-two.html`, không báo lỗi | **KHÔNG dùng được** | Hệ thống chỉ kiểm tra chuỗi rỗng (`length === 0`), không `trim()` khoảng trắng |
+
+### Phân tích các ca AI sinh KHÔNG dùng được (5/7 ca)
+AI đã suy diễn theo quy chuẩn kiểm thử form thanh toán thương mại điện tử thông thường (ràng buộc mã Zip 5 chữ số của Mỹ, chặn chữ cái/ký tự đặc biệt, `trim()` khoảng trắng). Trên thực tế, trang demo `saucedemo.com` chỉ kiểm tra duy nhất điều kiện ô `postal-code` không bị rỗng (`""`), còn mọi chuỗi khác rỗng (kể cả chữ cái, ký tự đặc biệt, độ dài 2 hoặc 15 ký tự, hay chỉ toàn dấu cách) đều được chấp nhận đi tiếp sang `checkout-step-two.html`.
