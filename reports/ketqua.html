@@ -1,0 +1,377 @@
+﻿<html>
+<head><meta charset="utf-8"/>
+<title>Test Report</title>
+<style type="text/css">
+html,
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+body {
+  padding: 2rem 1rem;
+  font-size: 0.85rem;
+}
+#html-content {
+  margin: 0 auto;
+  max-width: 70rem;
+}
+header {
+  display: flex;
+  align-items: center;
+}
+#title {
+  margin: 0;
+  flex-grow: 1;
+}
+#logo {
+  height: 4rem;
+}
+#timestamp {
+  color: #777;
+  margin-top: 0.5rem;
+}
+
+#summary {
+  color: #333;
+  margin: 2rem 0;
+  display: flex;
+  font-family: monospace;
+  font-size: 1rem;
+}
+#summary > div {
+  margin-right: 2rem;
+  background: #eee;
+  padding: 1rem;
+  min-width: 15rem;
+}
+#summary > div:last-child {
+  margin-right: 0;
+}
+@media only screen and (max-width: 720px) {
+  #summary {
+    flex-direction: column;
+  }
+  #summary > div {
+    margin-right: 0;
+    margin-top: 2rem;
+  }
+  #summary > div:first-child {
+    margin-top: 0;
+  }
+}
+
+.summary-total {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+.summary-passed {
+  color: #4f8a10;
+  border-left: 0.4rem solid #4f8a10;
+  padding-left: 0.5rem;
+}
+.summary-failed,
+.summary-obsolete-snapshots {
+  color: #d8000c;
+  border-left: 0.4rem solid #d8000c;
+  padding-left: 0.5rem;
+}
+.summary-pending {
+  color: #9f6000;
+  border-left: 0.4rem solid #9f6000;
+  padding-left: 0.5rem;
+}
+.summary-empty {
+  color: #999;
+  border-left: 0.4rem solid #999;
+}
+
+.test-result {
+  padding: 1rem;
+  margin-bottom: 0.25rem;
+}
+.test-result:last-child {
+  border: 0;
+}
+.test-result.passed {
+  background-color: #dff2bf;
+  color: #4f8a10;
+}
+.test-result.failed {
+  background-color: #ffbaba;
+  color: #d8000c;
+}
+.test-result.pending {
+  background-color: #ffdf61;
+  color: #9f6000;
+}
+
+.test-info {
+  display: flex;
+  justify-content: space-between;
+}
+.test-method-name {
+  width: 20%;
+  text-align: left;
+  font-weight: bold;
+  word-break: break-word;
+}
+.test-title {
+  width: 40%;
+  text-align: left;
+  font-style: italic;
+}
+.test-status {
+  width: 20%;
+  text-align: right;
+}
+.test-duration {
+  width: 10%;
+  text-align: right;
+  font-size: 0.75rem;
+}
+
+.test-class-container {
+  margin-bottom: 2rem;
+}
+.test-class-info {
+  padding: 1rem;
+  background-color: #eee;
+  color: #777;
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.25rem;
+}
+.test-class-info .class-name {
+  word-break: break-all;
+  flex-grow: 1;
+  font-family: monospace;
+  font-size: 1rem;
+}
+</style>
+</head>
+<body>
+<div id="html-content">
+    <header>
+        <h1 id="title">Test Report</h1>
+    </header>
+    <div id="metadata-container">
+        <div id="timestamp">Started: 2026-11-29T09:27:29.3248455+07:00</div>
+        <div id="summary">
+            <div id="suite-summary">
+                <div class="summary-total">Test Classes (6)</div>
+            </div>
+            <div id="test-summary">
+                <div class="summary-total">Test Cases (20)</div>
+                <div class="summary-passed">18 passed</div>
+                <div class="summary-failed summary-empty">2 failed</div>
+                <div class="summary-pending summary-empty">0 pending</div>
+            </div>
+        </div>
+    </div>
+  <div class="test-class-container">
+    <div class="test-class-info">
+        <div class="class-name">FirstTests.Tests.AlertIframeTests</div>
+    </div>
+    <div>
+        <div class="test-result Passed">
+            <div class="test-info">
+              <div class="test-method-name">PartC_JsAlert_AcceptAndAssertResult</div>
+              <div class="test-title">PartC_JsAlert_AcceptAndAssertResult</div>
+              <div class="test-status">Passed</div>
+              <div class="test-duration">00:00:07.3902700</div>
+            </div>
+        </div>
+        <div class="test-result Passed">
+            <div class="test-info">
+              <div class="test-method-name">PartC_JsConfirm_DismissAndAssertResult</div>
+              <div class="test-title">PartC_JsConfirm_DismissAndAssertResult</div>
+              <div class="test-status">Passed</div>
+              <div class="test-duration">00:00:06.0402420</div>
+            </div>
+        </div>
+        <div class="test-result Passed">
+            <div class="test-info">
+              <div class="test-method-name">PartC_JsPrompt_SendKeysAcceptAndAssertResult</div>
+              <div class="test-title">PartC_JsPrompt_SendKeysAcceptAndAssertResult</div>
+              <div class="test-status">Passed</div>
+              <div class="test-duration">00:00:05.2314670</div>
+            </div>
+        </div>
+        <div class="test-result Passed">
+            <div class="test-info">
+              <div class="test-method-name">PartC_TinyMceIframe_WriteTextAndSwitchBack</div>
+              <div class="test-title">PartC_TinyMceIframe_WriteTextAndSwitchBack</div>
+              <div class="test-status">Passed</div>
+              <div class="test-duration">00:00:07.3785200</div>
+            </div>
+        </div>
+    </div>
+  </div>
+  <div class="test-class-container">
+    <div class="test-class-info">
+        <div class="class-name">FirstTests.Tests.DemoFailTests</div>
+    </div>
+    <div>
+        <div class="test-result Failed">
+            <div class="test-info">
+              <div class="test-method-name">PartD_CoY_Rot_DeChupAnh</div>
+              <div class="test-title">PartD_CoY_Rot_DeChupAnh</div>
+              <div class="test-status">Failed</div>
+              <div class="test-duration">00:00:05.8310320</div>
+            </div>
+        </div>
+    </div>
+  </div>
+  <div class="test-class-container">
+    <div class="test-class-info">
+        <div class="class-name">FirstTests.Tests.LoginTests</div>
+    </div>
+    <div>
+        <div class="test-result Passed">
+            <div class="test-info">
+              <div class="test-method-name">CollectProducts_PrintsAndAssertsDetails</div>
+              <div class="test-title">CollectProducts_PrintsAndAssertsDetails</div>
+              <div class="test-status">Passed</div>
+              <div class="test-duration">00:00:03.7328320</div>
+            </div>
+        </div>
+        <div class="test-result Passed">
+            <div class="test-info">
+              <div class="test-method-name">DangNhap_01_standard_user</div>
+              <div class="test-title">DangNhap_01_standard_user</div>
+              <div class="test-status">Passed</div>
+              <div class="test-duration">00:00:03.0145010</div>
+            </div>
+        </div>
+        <div class="test-result Passed">
+            <div class="test-info">
+              <div class="test-method-name">DangNhap_02_problem_user</div>
+              <div class="test-title">DangNhap_02_problem_user</div>
+              <div class="test-status">Passed</div>
+              <div class="test-duration">00:00:03.9047780</div>
+            </div>
+        </div>
+        <div class="test-result Passed">
+            <div class="test-info">
+              <div class="test-method-name">DangNhap_03_locked_out_user</div>
+              <div class="test-title">DangNhap_03_locked_out_user</div>
+              <div class="test-status">Passed</div>
+              <div class="test-duration">00:00:03.0268030</div>
+            </div>
+        </div>
+        <div class="test-result Passed">
+            <div class="test-info">
+              <div class="test-method-name">DangNhap_04_standard_user</div>
+              <div class="test-title">DangNhap_04_standard_user</div>
+              <div class="test-status">Passed</div>
+              <div class="test-duration">00:00:02.9099300</div>
+            </div>
+        </div>
+        <div class="test-result Passed">
+            <div class="test-info">
+              <div class="test-method-name">DangNhap_05_user_khong_ton_tai</div>
+              <div class="test-title">DangNhap_05_user_khong_ton_tai</div>
+              <div class="test-status">Passed</div>
+              <div class="test-duration">00:00:04.0589030</div>
+            </div>
+        </div>
+        <div class="test-result Passed">
+            <div class="test-info">
+              <div class="test-method-name">DangNhap_06_Rong</div>
+              <div class="test-title">DangNhap_06_Rong</div>
+              <div class="test-status">Passed</div>
+              <div class="test-duration">00:00:03.0676160</div>
+            </div>
+        </div>
+        <div class="test-result Passed">
+            <div class="test-info">
+              <div class="test-method-name">DangNhap_07_standard_user</div>
+              <div class="test-title">DangNhap_07_standard_user</div>
+              <div class="test-status">Passed</div>
+              <div class="test-duration">00:00:02.7248039</div>
+            </div>
+        </div>
+        <div class="test-result Passed">
+            <div class="test-info">
+              <div class="test-method-name">DangNhap_08_Rong</div>
+              <div class="test-title">DangNhap_08_Rong</div>
+              <div class="test-status">Passed</div>
+              <div class="test-duration">00:00:04.2915130</div>
+            </div>
+        </div>
+        <div class="test-result Passed">
+            <div class="test-info">
+              <div class="test-method-name">DangNhap_09__standard_user_</div>
+              <div class="test-title">DangNhap_09__standard_user_</div>
+              <div class="test-status">Passed</div>
+              <div class="test-duration">00:00:03.8766470</div>
+            </div>
+        </div>
+        <div class="test-result Passed">
+            <div class="test-info">
+              <div class="test-method-name">DangNhap_10__OR_1_1_</div>
+              <div class="test-title">DangNhap_10__OR_1_1_</div>
+              <div class="test-status">Passed</div>
+              <div class="test-duration">00:00:02.8994840</div>
+            </div>
+        </div>
+    </div>
+  </div>
+  <div class="test-class-container">
+    <div class="test-class-info">
+        <div class="class-name">FirstTests.Tests.SortTests</div>
+    </div>
+    <div>
+        <div class="test-result Passed">
+            <div class="test-info">
+              <div class="test-method-name">SortProducts_PriceLowToHigh_PricesAreSortedAscending</div>
+              <div class="test-title">SortProducts_PriceLowToHigh_PricesAreSortedAscending</div>
+              <div class="test-status">Passed</div>
+              <div class="test-duration">00:00:03.7514320</div>
+            </div>
+        </div>
+    </div>
+  </div>
+  <div class="test-class-container">
+    <div class="test-class-info">
+        <div class="class-name">FirstTests.Tests.Tests</div>
+    </div>
+    <div>
+        <div class="test-result Passed">
+            <div class="test-info">
+              <div class="test-method-name">OpenExampleSite_TitleIsCorrect</div>
+              <div class="test-title">OpenExampleSite_TitleIsCorrect</div>
+              <div class="test-status">Passed</div>
+              <div class="test-duration">00:00:02.1313800</div>
+            </div>
+        </div>
+    </div>
+  </div>
+  <div class="test-class-container">
+    <div class="test-class-info">
+        <div class="class-name">FirstTests.Tests.WaitTests</div>
+    </div>
+    <div>
+        <div class="test-result Passed">
+            <div class="test-info">
+              <div class="test-method-name">PartA_CoWait_Pass</div>
+              <div class="test-title">PartA_CoWait_Pass</div>
+              <div class="test-status">Passed</div>
+              <div class="test-duration">00:00:10.7254000</div>
+            </div>
+        </div>
+        <div class="test-result Failed">
+            <div class="test-info">
+              <div class="test-method-name">PartA_KhongWait_Rot</div>
+              <div class="test-title">PartA_KhongWait_Rot</div>
+              <div class="test-status">Failed</div>
+              <div class="test-duration">00:00:05.2638250</div>
+            </div>
+        </div>
+    </div>
+  </div>
+</div>
+</body>
