@@ -37,7 +37,8 @@ public static class ScreenshotHelper
             }
 
             string timestamp = DateTime.Now.ToString("yyyyMMdd_HHmmss_fff");
-            string fileName = $"{safeTestName}_{timestamp}.png";
+            string uniqueSuffix = $"T{Environment.CurrentManagedThreadId:00}_{Guid.NewGuid().ToString("N")[..4]}";
+            string fileName = $"{safeTestName}_{timestamp}_{uniqueSuffix}.png";
             string filePath = Path.Combine(screenshotsDir, fileName);
 
             screenshot.SaveAsFile(filePath);

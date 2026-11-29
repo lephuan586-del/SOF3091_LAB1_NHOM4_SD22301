@@ -1,0 +1,79 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  FirstTest -> C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll
+Test run for C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll
+NUnit Adapter 5.0.0.0: Test execution started
+Running selected tests in C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll
+   NUnit3TestExecutor discovered 11 of 11 NUnit test cases using Current Discovery mode, Non-Explicit run
+2026-11-29 09:18:16.633 [INFO] [T14] BAT DAU: CollectProducts_PrintsAndAssertsDetails | Browser=chrome Headless=True SessionId=N/A
+2026-11-29 09:18:18.248 [INFO] [T14] KET QUA: OK - CollectProducts_PrintsAndAssertsDetails
+Sản phẩm: Sauce Labs Backpack | Giá: $29.99
+Sản phẩm: Sauce Labs Bike Light | Giá: $9.99
+Sản phẩm: Sauce Labs Bolt T-Shirt | Giá: $15.99
+Sản phẩm: Sauce Labs Fleece Jacket | Giá: $49.99
+Sản phẩm: Sauce Labs Onesie | Giá: $7.99
+Sản phẩm: Test.allTheThings() T-Shirt (Red) | Giá: $15.99
+
+  Passed CollectProducts_PrintsAndAssertsDetails [3 s]
+  Standard Output Messages:
+ Sản phẩm: Sauce Labs Backpack | Giá: $29.99
+ Sản phẩm: Sauce Labs Bike Light | Giá: $9.99
+ Sản phẩm: Sauce Labs Bolt T-Shirt | Giá: $15.99
+ Sản phẩm: Sauce Labs Fleece Jacket | Giá: $49.99
+ Sản phẩm: Sauce Labs Onesie | Giá: $7.99
+ Sản phẩm: Test.allTheThings() T-Shirt (Red) | Giá: $15.99
+
+
+2026-11-29 09:18:20.240 [INFO] [T14] BAT DAU: DangNhap_01_standard_user | Browser=chrome Headless=True SessionId=N/A
+2026-11-29 09:18:21.498 [ERROR] [T14] KET QUA: ROT - DangNhap_01_standard_user |   Dang nhap voi Username: 'standard_user' | Ghi chu: 'Dang nhap thanh cong voi tai khoan tieu chuan' - Ket qua khong khop voi ky vong (False).
+Da chup anh loi va luu tai: C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\TestResults\Screenshots\DangNhap_01_standard_user_20261129_091821_840_T14_3494.png
+2026-11-29 09:18:21.844 [ERROR] [T14] Anh loi: C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\TestResults\Screenshots\DangNhap_01_standard_user_20261129_091821_840_T14_3494.png
+  Failed DangNhap_01_standard_user [3 s]
+  Error Message:
+     Dang nhap voi Username: 'standard_user' | Ghi chu: 'Dang nhap thanh cong voi tai khoan tieu chuan' - Ket qua khong khop voi ky vong (False).
+Assert.That(inventoryPage.DaHienThi(), Is.EqualTo(thanhCong))
+  Expected: False
+  But was:  True
+
+  Stack Trace:
+     at FirstTests.Tests.LoginTests.KiemThuDangNhap_DataDriven(String username, String password, Boolean thanhCong, String ghiChu) in C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\Tests\LoginTests.cs:line 49
+
+1)    at FirstTests.Tests.LoginTests.KiemThuDangNhap_DataDriven(String username, String password, Boolean thanhCong, String ghiChu) in C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\Tests\LoginTests.cs:line 49
+
+
+2026-11-29 09:18:23.372 [INFO] [T14] BAT DAU: DangNhap_02_problem_user | Browser=chrome Headless=True SessionId=N/A
+2026-11-29 09:18:24.548 [INFO] [T14] KET QUA: OK - DangNhap_02_problem_user
+  Passed DangNhap_02_problem_user [2 s]
+2026-11-29 09:18:26.057 [INFO] [T14] BAT DAU: DangNhap_03_locked_out_user | Browser=chrome Headless=True SessionId=N/A
+2026-11-29 09:18:28.617 [INFO] [T14] KET QUA: OK - DangNhap_03_locked_out_user
+  Passed DangNhap_03_locked_out_user [4 s]
+2026-11-29 09:18:30.224 [INFO] [T14] BAT DAU: DangNhap_04_standard_user | Browser=chrome Headless=True SessionId=N/A
+2026-11-29 09:18:31.188 [INFO] [T14] KET QUA: OK - DangNhap_04_standard_user
+  Passed DangNhap_04_standard_user [2 s]
+2026-11-29 09:18:33.861 [INFO] [T14] BAT DAU: DangNhap_05_user_khong_ton_tai | Browser=chrome Headless=True SessionId=N/A
+2026-11-29 09:18:34.818 [INFO] [T14] KET QUA: OK - DangNhap_05_user_khong_ton_tai
+  Passed DangNhap_05_user_khong_ton_tai [3 s]
+2026-11-29 09:18:36.364 [INFO] [T14] BAT DAU: DangNhap_06_Rong | Browser=chrome Headless=True SessionId=N/A
+2026-11-29 09:18:37.300 [INFO] [T14] KET QUA: OK - DangNhap_06_Rong
+  Passed DangNhap_06_Rong [2 s]
+2026-11-29 09:18:38.812 [INFO] [T14] BAT DAU: DangNhap_07_standard_user | Browser=chrome Headless=True SessionId=N/A
+2026-11-29 09:18:39.746 [INFO] [T14] KET QUA: OK - DangNhap_07_standard_user
+  Passed DangNhap_07_standard_user [2 s]
+2026-11-29 09:18:41.246 [INFO] [T14] BAT DAU: DangNhap_08_Rong | Browser=chrome Headless=True SessionId=N/A
+2026-11-29 09:18:42.873 [INFO] [T14] KET QUA: OK - DangNhap_08_Rong
+  Passed DangNhap_08_Rong [3 s]
+2026-11-29 09:18:45.034 [INFO] [T14] BAT DAU: DangNhap_09__standard_user_ | Browser=chrome Headless=True SessionId=N/A
+2026-11-29 09:18:46.103 [INFO] [T14] KET QUA: OK - DangNhap_09__standard_user_
+  Passed DangNhap_09__standard_user_ [2 s]
+2026-11-29 09:18:48.571 [INFO] [T14] BAT DAU: DangNhap_10__OR_1_1_ | Browser=chrome Headless=True SessionId=N/A
+2026-11-29 09:18:49.828 [INFO] [T14] KET QUA: OK - DangNhap_10__OR_1_1_
+NUnit Adapter 5.0.0.0: Test execution complete
+  Passed DangNhap_10__OR_1_1_ [3 s]
+
+Test Run Failed.
+Total tests: 11
+     Passed: 10
+     Failed: 1
+ Total time: 39.8700 Seconds

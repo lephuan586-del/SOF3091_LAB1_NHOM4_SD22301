@@ -19,7 +19,10 @@ public abstract class BaseTest
         Config = ConfigReader.Current;
         Driver = DriverFactory.Create(Config);
 
-        TestContext.Progress.WriteLine($"Browser: {Config.Browser}, Headless: {Config.Headless}");
+        string sessionId = (Driver as IHasSessionId)?.SessionId?.ToString()
+            ?? (Driver as WebDriver)?.SessionId?.ToString()
+            ?? "N/A";
+        Log.Info($"BAT DAU: {TestContext.CurrentContext.Test.Name} | Browser={Config.Browser} Headless={Config.Headless} SessionId={sessionId}");
 
         if (!string.IsNullOrWhiteSpace(StartUrl))
         {
@@ -32,14 +35,35 @@ public abstract class BaseTest
     {
         try
         {
-            if (TestContext.CurrentContext.Result.Outcome.Status == TestStatus.Failed && Driver != null)
+            var outcome = TestContext.CurrentContext.Result.Outcome.Status;
+            string testName = TestContext.CurrentContext.Test.Name;
+
+            if (outcome == TestStatus.Failed)
             {
-                ScreenshotHelper.Capture(Driver, TestContext.CurrentContext.Test.Name);
+                string errorMsg = TestContext.CurrentContext.Result.Message ?? string.Empty;
+                string firstLine = errorMsg
+                    .Split(new[] { '\r', '\n' }, StringSplitOptions.RemoveEmptyEntries)
+                    .FirstOrDefault() ?? "Khong co thong diep loi";
+
+                Log.Error($"KET QUA: ROT - {testName} | {firstLine}");
+
+                if (Driver != null)
+                {
+                    string? screenshotPath = ScreenshotHelper.Capture(Driver, testName);
+                    if (!string.IsNullOrEmpty(screenshotPath))
+                    {
+                        Log.Error($"Anh loi: {screenshotPath}");
+                    }
+                }
+            }
+            else
+            {
+                Log.Info($"KET QUA: OK - {testName}");
             }
         }
         catch (Exception ex)
         {
-            TestContext.Progress.WriteLine($"Loi chup anh: {ex.Message}");
+            Log.Error($"Loi trong TearDown: {ex.Message}");
         }
         finally
         {
