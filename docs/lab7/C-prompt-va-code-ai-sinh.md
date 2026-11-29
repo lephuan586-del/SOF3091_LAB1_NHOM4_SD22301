@@ -164,7 +164,7 @@ QUY ƯỚC BẮT BUỘC:
 - Mọi thao tác tìm phần tử đều dùng Tim() / TimTatCa() có chờ của BasePage.
 - Tất cả locator phải khai báo là private readonly By.
 - Tái sử dụng Page Object đã có (LoginPage, InventoryPage).
-- KHÔNG tự tạo ChromeDriver/IWebDriver, KHÔNG dùng Thread.Sleep, KHÔNG viết cứng URL, KHÔNG viết [SetUp]/[TearDown] trong test.
+- KHÔNG tự tạo ChromeDriver/IWebDriver, KHÔNG dùng sleep co dinh, KHÔNG viết cứng URL, KHÔNG viết [SetUp]/[TearDown] trong test.
 - Test có gắn [Category] và đặt tên theo phong cách tiếng Việt không dấu / giống test hiện có.
 - Các hàm kiểm tra CÓ/KHÔNG (như DaHienThi) không được ném exception khi phần tử không tồn tại.
 
@@ -261,5 +261,5 @@ public class CartTests : BaseTest
 
 **Giải thích ngắn gọn:**
 - `CartPage` kế thừa `BasePage`, toàn bộ locator đặt `private readonly By` và tương tác qua `Tim()` / `TimTatCa()` / `CoHienThi()`, không ném ngoại lệ ở `DaHienThi()`.
-- `CartTests` kế thừa `BaseTest`, tái sử dụng `LoginPage` và `InventoryPage`, không tự tạo driver, không viết cứng URL hay `Thread.Sleep`.
+- `CartTests` kế thừa `BaseTest`, tái sử dụng `LoginPage` và `InventoryPage`, không tự tạo driver, không viết cứng URL hay `sleep co dinh`.
 - Lưu ý: `CartTests` giả định `InventoryPage` đã có sẵn các hàm `ThemSanPhamVaoGio(string slug)`, `LaySoLuongBadgeGioHang()` và `MoGioHang()`. Nếu `InventoryPage` chưa có, cần bổ sung tối thiểu 3 hàm này.

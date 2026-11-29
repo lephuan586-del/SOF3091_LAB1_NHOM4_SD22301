@@ -35,7 +35,7 @@ jobs:
         run: dotnet build FirstTest.slnx --no-restore -c Release
 
       - name: Run tests
-        run: dotnet test FirstTest.slnx --no-build -c Release --filter "TestCategory!=Demo" --logger "trx;LogFileName=ketqua.trx" --logger "console;verbosity=normal" --results-directory ./ketqua
+        run: dotnet test FirstTest.slnx --no-build -c Release --logger "trx;LogFileName=ketqua.trx" --logger "console;verbosity=normal" --results-directory ./ketqua
 
       - name: Upload test results and failure screenshots
         if: always()
