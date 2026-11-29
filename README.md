@@ -1015,3 +1015,92 @@ Assert.That(driver.FindElement(By.CssSelector("[data-test='error']")).Text, Is.E
 
 ### Phân tích các ca AI sinh KHÔNG dùng được (5/7 ca)
 AI đã suy diễn theo quy chuẩn kiểm thử form thanh toán thương mại điện tử thông thường (ràng buộc mã Zip 5 chữ số của Mỹ, chặn chữ cái/ký tự đặc biệt, `trim()` khoảng trắng). Trên thực tế, trang demo `saucedemo.com` chỉ kiểm tra duy nhất điều kiện ô `postal-code` không bị rỗng (`""`), còn mọi chuỗi khác rỗng (kể cả chữ cái, ký tự đặc biệt, độ dài 2 hoặc 15 ký tự, hay chỉ toàn dấu cách) đều được chấp nhận đi tiếp sang `checkout-step-two.html`.
+
+
+---
+
+# Lab 7 — Khai thác AI trong kiểm thử
+
+- **Môn:** Kiểm thử nâng cao (SOF3091)
+- **Site thử nghiệm:** [saucedemo.com](https://www.saucedemo.com)
+- **Tính năng lựa chọn:** Thêm sản phẩm vào giỏ hàng và thanh toán (Cart + Checkout)
+- **Công cụ AI sử dụng:** Google Gemini (Antigravity)
+
+---
+
+## Phần A — Prompt 4 thành phần & Bộ test case AI đề xuất
+
+- **Tài liệu nguyên văn (Prompt + 15 ca kiểm thử AI sinh):** [docs/lab7/A-prompt-va-testcase.md](docs/lab7/A-prompt-va-testcase.md)
+- **Kết quả:** AI đề xuất **15 ca** gồm: **6 ca thường** (`TC-01`..`TC-06`), **5 ca biên** (`TC-07`..`TC-11`), **4 ca lỗi** (`TC-12`..`TC-15`).
+
+---
+
+## Phần B — Chọn lọc & Thẩm định test case (GIỮ / BỎ / SỬA)
+
+- **Tài liệu chi tiết & giải thích các ca BỎ:** [docs/lab7/B-tham-dinh-testcase.md](docs/lab7/B-tham-dinh-testcase.md)
+- **Tổng hợp:** **10 GIỮ** | **1 SỬA** | **4 BỎ** (Tổng: 15 ca).
+
+| Mã | Kết luận | Hành vi thật quan sát được trên `saucedemo.com` | Lý do |
+|:---|:---:|:---|:---|
+| TC-01 | **GIỮ** | `#add-to-cart-sauce-labs-backpack` → nút đổi thành `Remove`, badge hiện `"1"`, Cart có `Sauce Labs Backpack` (`$29.99`). | Khớp hoàn toàn thực tế. |
+| TC-02 | **GIỮ** | Thêm 2 sản phẩm → badge `"2"`, Cart hiển thị đủ 2 item đúng tên và giá. | Khớp thực tế. |
+| TC-03 | **GIỮ** | Nhấn `#remove-sauce-labs-bike-light` ở Cart → còn 1 item, badge `"1"`. | Khớp thực tế. |
+| TC-04 | **GIỮ** | Nhấn `#continue-shopping` → quay về `inventory.html`, badge `"1"` giữ nguyên. | Khớp thực tế. |
+| TC-05 | **GIỮ** | Điền đủ thông tin → `checkout-step-two.html` (Item total, Tax, Total) → `#finish` → `checkout-complete.html` (`"Thank you for your order!"`). | Khớp thực tế. |
+| TC-06 | **GIỮ** | Nhấn `#back-to-products` → quay về `inventory.html`, badge biến mất (`Count == 0`). | Khớp thực tế. |
+| TC-07 | **SỬA** | Giỏ rỗng: nút `#checkout` vẫn bật, bấm vào chuyển sang `checkout-step-one.html` (`errorCount == 0`). | AI kỳ vọng chặn giỏ rỗng. **Sửa thành:** ghi nhận hành vi thật của site demo là vẫn cho qua `checkout-step-one.html`. |
+| TC-08 | **BỎ** | `[data-test='item-quantity']` là `<div>` tĩnh `"1"`, không có ô `input` chỉnh số lượng (`Count == 0`). | Tính năng không tồn tại trên site. |
+| TC-09 | **BỎ** | Nhập `"   "` vào cả 3 ô vẫn đi tiếp sang `checkout-step-two.html` (`errorCount == 0`). | Site không `trim()` khoảng trắng; kỳ vọng của AI sai. |
+| TC-10 | **BỎ** | Nhập 255 ký tự `'a'` nhận đủ `255` ký tự và đi tiếp sang `checkout-step-two.html`. | Site không giới hạn 50 ký tự; Assert của AI sai. |
+| TC-11 | **GIỮ** | Thêm 6 sản phẩm → badge `"6"`, Overview tính `Item total: $129.94 | Tax: $10.40 | Total: $140.34`. | Khớp thực tế. |
+| TC-12 | **GIỮ** | Trống First Name → `"Error: First Name is required"`. | Khớp thực tế. |
+| TC-13 | **GIỮ** | Trống Last Name → `"Error: Last Name is required"`. | Khớp thực tế. |
+| TC-14 | **GIỮ** | Trống Postal Code → `"Error: Postal Code is required"`. | Khớp thực tế. |
+| TC-15 | **BỎ** | Không có ô nhập mã giảm giá hay form nhập thẻ thanh toán (`Count == 0`). | AI "ảo giác" tính năng không có trên `saucedemo.com`. |
+
+---
+
+## Phần C — AI sinh code đúng chuẩn framework & Thẩm định
+
+- **Code thô & Prompt:** [docs/lab7/C-prompt-va-code-ai-sinh.md](docs/lab7/C-prompt-va-code-ai-sinh.md)
+- **Checklist & Diff sửa lỗi:** [docs/lab7/C-thamdinh-checklist.md](docs/lab7/C-thamdinh-checklist.md)
+- **Giải thích từng dòng code giữ lại:** [docs/lab7/C-giai-thich-tung-dong.md](docs/lab7/C-giai-thich-tung-dong.md)
+- **Code áp dụng trong repo:** `FirstTest/Pages/CartPage.cs`, `FirstTest/Tests/CartTests.cs` (ca `TC-01`), bổ sung tối thiểu 3 hàm vào `FirstTest/Pages/InventoryPage.cs`.
+
+### Checklist 6 điểm thẩm định
+- [x] **1. Locator thật:** Kiểm tra trên DOM thật (`#add-to-cart-sauce-labs-backpack`, `[data-test='shopping-cart-link']`, `[data-test='shopping-cart-badge']`, `[data-test='title']`, `[data-test='inventory-item']`, `[data-test='inventory-item-name']`, `[data-test='inventory-item-price']` đều khớp đúng `1` phần tử/item).
+- [x] **2. Assert đúng nghiệp vụ:** Khớp kết quả thẩm định `TC-01` (badge `"1"`, 1 sản phẩm `"Sauce Labs Backpack"`, giá `"$29.99"`).
+- [x] **3. Dùng wait:** Không có `Thread.Sleep`; mọi thao tác đều dùng `Tim()`, `TimTatCa()`, `CoHienThi()`, `WebDriverWait` (đã grep xác nhận).
+- [x] **4. Đúng chuẩn khung:** Kế thừa `BasePage`/`BaseTest`, locator `private readonly By`, tái dùng `LoginPage`/`InventoryPage`, có `[Category]`, không tự tạo driver/URL cứng/`[SetUp]`/`[TearDown]` (đã grep xác nhận).
+- [x] **5. Không thừa:** Đã xóa các locator/hàm không dùng đến trong `CartPage.cs` (`nutTiepTucMuaSam`, `nutThanhToan`, `TiepTucMuaSam()`).
+- [ ] **6. Hiểu từng dòng:** *(SV tự đánh dấu sau khi đọc và hiểu giải thích tại `docs/lab7/C-giai-thich-tung-dong.md`)*
+
+---
+
+## Phần D — Bài Debug có AI hỗ trợ
+
+- **File test mẫu chứa 2 lỗi thật (đuôi `.txt` để không biên dịch khi chưa chạy):** [docs/lab7/debug/CartDebugTests.cs.txt](docs/lab7/debug/CartDebugTests.cs.txt)
+- **Hướng dẫn & Stack trace thật (Lần 1 + Lần 2):** [docs/lab7/D-debug-co-ai.md](docs/lab7/D-debug-co-ai.md)
+- **Trạng thái repo:** Đã diễn tập đủ 2 vòng sửa lỗi tới khi xanh và dọn sạch file tạm khỏi `FirstTest/Tests/`.
+
+---
+
+## Phần E — Ghi nhận các chỗ AI làm sai
+
+- **Tài liệu chi tiết:** [docs/lab7/E-ai-lam-sai.md](docs/lab7/E-ai-lam-sai.md)
+- **Tóm tắt 3 lỗi thực tế ghi nhận được:**
+  1. AI "ảo giác" tính năng không tồn tại (`TC-08` chỉnh số lượng, `TC-15` mã giảm giá/thẻ thanh toán).
+  2. AI suy diễn sai quy tắc validation (`TC-07` giỏ rỗng, `TC-09` khoảng trắng, `TC-10` giới hạn 50 ký tự).
+  3. Code sinh ở Phần C gọi hàm chưa tồn tại trên `InventoryPage.cs` và để lại locator/hàm thừa trong `CartPage.cs`.
+
+---
+
+## Minh chứng Lab 7 (Ảnh chụp màn hình)
+
+- Hội thoại Prompt + bộ test case (Phần A): ![Prompt và Test Case Phần A](screenshots/lab7-hoi-thoai-prompt-a.png)
+- Hội thoại sinh code (Phần C): ![Hội thoại sinh code Phần C](screenshots/lab7-hoi-thoai-prompt-c.png)
+- Kết quả `dotnet build` / `dotnet test` xanh của code mới (Phần C): ![Test xanh Phần C](screenshots/lab7-test-xanh-phan-c.png)
+- Debug trước khi sửa (Phần D): ![Debug trước khi sửa](screenshots/lab7-debug-truoc.png)
+- Debug sau khi sửa xanh (Phần D): ![Debug sau khi sửa](screenshots/lab7-debug-sau.png)
+- Hội thoại hỏi AI chẩn đoán (Phần D): ![Hội thoại hỏi AI debug](screenshots/lab7-hoi-thoai-debug.png)
+- Minh chứng chỗ AI làm sai (Phần E): ![AI làm sai Phần E](screenshots/lab7-ai-lam-sai.png)
