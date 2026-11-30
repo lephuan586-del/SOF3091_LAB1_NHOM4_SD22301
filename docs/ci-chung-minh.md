@@ -25,7 +25,9 @@ Tài liệu này ghi nhận quá trình kiểm chứng workflow `.github/workflo
 
 - **Commit sửa:** `fix: sua lai ca test de ci xanh` (hoàn tác kỳ vọng trong `FirstTest/Tests/UnitTest1.cs` về `"Example Domain"` và bổ sung tài liệu này).
 - **Cách sửa:** Khôi phục đúng tiêu đề trang `example.com` (`"Example Domain"`).
-- **URL lần chạy XANH trên nhánh `ci/chung-minh-do-xanh`:** *(được cập nhật ngay khi lần chạy hoàn tất)*
+- **URL lần chạy XANH trên nhánh `ci/chung-minh-do-xanh`:**
+  - Push: https://github.com/lephuan586-del/SOF3091_LAB1_NHOM4_SD22301/actions/runs/46344735410 (53s, XANH)
+  - Pull Request #4: https://github.com/lephuan586-del/SOF3091_LAB1_NHOM4_SD22301/actions/runs/46344739504 (46s, XANH)
 
 ---
 
