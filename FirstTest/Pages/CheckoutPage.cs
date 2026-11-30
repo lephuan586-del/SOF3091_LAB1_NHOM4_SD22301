@@ -42,6 +42,7 @@ public class CheckoutPage : BasePage
             return;
         }
 
+        wait.IgnoreExceptionTypes(typeof(NoSuchElementException), typeof(StaleElementReferenceException));
         wait.Until(d =>
         {
             var element = d.FindElement(locator);
@@ -50,16 +51,19 @@ public class CheckoutPage : BasePage
                 return false;
             }
 
-            if (element.GetAttribute("value") == value)
+            string current = element.GetAttribute("value") ?? string.Empty;
+            if (current == value)
             {
                 return true;
             }
 
-            element.Click();
-            element.SendKeys(Keys.Control + "a");
-            element.SendKeys(Keys.Backspace);
+            if (!string.IsNullOrEmpty(current))
+            {
+                element.Clear();
+            }
+
             element.SendKeys(value);
-            return element.GetAttribute("value") == value;
+            return (element.GetAttribute("value") ?? string.Empty) == value;
         });
     }
 
