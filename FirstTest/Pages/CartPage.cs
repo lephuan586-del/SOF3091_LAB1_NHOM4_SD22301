@@ -9,6 +9,8 @@ public class CartPage : BasePage
     private readonly By danhSachItemTrongGio = By.CssSelector("[data-test='inventory-item']");
     private readonly By tenItemTrongGio = By.CssSelector("[data-test='inventory-item-name']");
     private readonly By giaItemTrongGio = By.CssSelector("[data-test='inventory-item-price']");
+    private readonly By nutCheckout = By.Id("checkout");
+    private readonly By badgeGioHang = By.CssSelector("[data-test='shopping-cart-badge']");
 
     public CartPage(IWebDriver driver) : base(driver)
     {
@@ -61,5 +63,33 @@ public class CartPage : BasePage
     public List<string> LayDanhSachGiaSanPham()
     {
         return TimTatCa(giaItemTrongGio).Select(el => el.Text).ToList();
+    }
+
+    /// <summary>
+    /// Xóa một sản phẩm khỏi giỏ hàng theo mã slug.
+    /// </summary>
+    public CartPage XoaSanPham(string slug)
+    {
+        var nutXoa = Tim(By.Id($"remove-{slug}"));
+        ((IJavaScriptExecutor)driver).ExecuteScript("arguments[0].click();", nutXoa);
+        return this;
+    }
+
+    /// <summary>
+    /// Lấy số lượng hiển thị trên badge biểu tượng giỏ hàng ("0" nếu không hiển thị).
+    /// </summary>
+    public string LaySoLuongBadgeGioHang()
+    {
+        return CoHienThi(badgeGioHang) ? Tim(badgeGioHang).Text : "0";
+    }
+
+    /// <summary>
+    /// Nhấn nút Checkout để chuyển sang trang nhập thông tin thanh toán.
+    /// </summary>
+    public CheckoutPage BamCheckout()
+    {
+        var btn = Tim(nutCheckout);
+        ((IJavaScriptExecutor)driver).ExecuteScript("arguments[0].click();", btn);
+        return new CheckoutPage(driver);
     }
 }

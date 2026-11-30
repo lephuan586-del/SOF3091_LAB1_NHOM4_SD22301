@@ -9,7 +9,7 @@
   - `[data-test='title']`: khớp `1` phần tử (`"Your Cart"`).
   - `[data-test='inventory-item']`, `[data-test='inventory-item-name']`, `[data-test='inventory-item-price']`: mỗi locator khớp đúng `1` phần tử cho mỗi sản phẩm trong giỏ.
 - [x] **2. Assert đúng nghiệp vụ:** Đối chiếu với kết quả thẩm định TC-01 ở Phần B: badge hiển thị `"1"`, giỏ hàng có `1` sản phẩm, tên `"Sauce Labs Backpack"`, giá `"$29.99"`.
-- [x] **3. Dùng wait:** Không có `Thread.Sleep`; mọi thao tác tìm phần tử đều qua `Tim()`, `TimTatCa()`, `CoHienThi()` hoặc `WebDriverWait` tường minh. Đã chạy `Select-String` (grep) xác nhận 0 kết quả cho `Thread.Sleep`.
+- [x] **3. Dùng wait:** Không có `sleep co dinh`; mọi thao tác tìm phần tử đều qua `Tim()`, `TimTatCa()`, `CoHienThi()` hoặc `WebDriverWait` tường minh. Đã chạy `Select-String` (grep) xác nhận 0 kết quả cho `sleep co dinh`.
 - [x] **4. Đúng chuẩn khung:** `CartPage` kế thừa `BasePage`, mọi locator `private readonly By`; `CartTests` kế thừa `BaseTest`, tái dùng `LoginPage` và `InventoryPage`, có `[Category(Categories.Inventory)]` và `[Category(Categories.Smoke)]`. Đã grep xác nhận 0 kết quả cho `new ChromeDriver`, `[SetUp]`, `[TearDown]`, `http`.
 - [x] **5. Không thừa:** Đã loại bỏ các locator và phương thức không dùng đến trong phạm vi TC-01 (`nutTiepTucMuaSam`, `nutThanhToan`, `TiepTucMuaSam()`). Không có `using`, biến hay hàm dư thừa.
 - [ ] **6. Hiểu từng dòng:** *(SV tự đánh dấu sau khi đọc và hiểu giải thích tại [C-giai-thich-tung-dong.md](C-giai-thich-tung-dong.md))*

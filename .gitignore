@@ -483,3 +483,8 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+# Ket qua test CI va anh chup loi tu sinh
+ketqua/
+TestResults/
+screenshots/*_T*.png

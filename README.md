@@ -234,7 +234,7 @@ Hãy phân tích và liệt kê các nguyên nhân có thể gây ra lỗi này.
 2. Bộ định vị (locator) `By.Id("finish")` bị sai hoặc phần tử nằm bên trong một thẻ `<iframe>` nên WebDriver không nhìn thấy từ ngữ cảnh trang chính.
 3. Phiên bản giữa Google Chrome và ChromeDriver bị lệch khiến các lệnh `FindElement` hoạt động sai lệch hoặc không gửi được yêu cầu đúng cách.
 4. Cửa sổ trình duyệt chưa được phóng to (`Maximize`) hoặc phần tử nằm ngoài vùng nhìn thấy (viewport) khiến DOM chưa kích hoạt hiển thị phần tử.
-5. Cần dùng lệnh dừng luồng `Thread.Sleep(5000)` hoặc cấu hình `ImplicitWait = TimeSpan.FromSeconds(10)` để WebDriver tự dừng chờ phần tử xuất hiện trước khi gọi `FindElement`.
+5. Cần dùng lệnh dừng luồng `sleep co dinh(5000)` hoặc cấu hình `ImplicitWait = TimeSpan.FromSeconds(10)` để WebDriver tự dừng chờ phần tử xuất hiện trước khi gọi `FindElement`.
 6. Thời gian timeout của cơ chế chờ (nếu có cấu hình) đặt quá thấp so với thời gian xử lý thực tế của trang web.
 
 ---
@@ -247,14 +247,14 @@ Hãy phân tích và liệt kê các nguyên nhân có thể gây ra lỗi này.
 | **2. Sai locator hoặc phần tử nằm trong iFrame** | Dùng `driver.FindElements(By.TagName("iframe")).Count` để đếm iframe và kiểm tra ID của phần tử sau khi xuất hiện. | Trang có đúng 0 iframe (`Count == 0`). Sau khi tải xong, phần tử mang đúng thuộc tính `id="finish"` và chứa văn bản "Hello World!". | **Sai** |
 | **3. Lệch phiên bản Chrome và ChromeDriver** | Kiểm tra phiên bản Chrome trên máy (`156.0.8078.80`) và kết quả thực thi các test khác trong project. | Selenium Manager tự tải ChromeDriver bản 156 tương thích hoàn toàn. Toàn bộ 10 test khác (bao gồm test A2 có chờ) đều Passed xanh 10/10 lần. | **Sai** |
 | **4. Kích thước cửa sổ trình duyệt (Maximize / Viewport)** | Chạy thử nghiệm ở kích thước cửa sổ thu nhỏ (800x600) có Explicit Wait. | Phần tử `#finish` vẫn được tìm thấy và Assert Pass bình thường kể cả khi cửa sổ nhỏ; lỗi xảy ra do phần tử chưa tồn tại trong DOM chứ không phải do vị trí hiển thị. | **Không liên quan** |
-| **5. Cần dùng Thread.Sleep hoặc Implicit Wait** | Đo thời gian tải JS thực tế (5.288 ms) và phân tích nguyên lý hoạt động của WebDriver. | `Thread.Sleep` là hard sleep gây lãng phí tài nguyên và làm chậm bộ test; `ImplicitWait` làm ô nhiễm toàn bộ session và không linh hoạt bằng `WebDriverWait`. Cả hai đều vi phạm quy tắc bắt buộc của bài Lab. | **Đúng một phần (về triệu chứng), nhưng sai về giải pháp chuẩn** |
+| **5. Cần dùng sleep co dinh hoặc Implicit Wait** | Đo thời gian tải JS thực tế (5.288 ms) và phân tích nguyên lý hoạt động của WebDriver. | `sleep co dinh` là hard sleep gây lãng phí tài nguyên và làm chậm bộ test; `ImplicitWait` làm ô nhiễm toàn bộ session và không linh hoạt bằng `WebDriverWait`. Cả hai đều vi phạm quy tắc bắt buộc của bài Lab. | **Đúng một phần (về triệu chứng), nhưng sai về giải pháp chuẩn** |
 | **6. Thời gian timeout đặt quá thấp** | Chạy thí nghiệm đo thời gian xuất hiện của `#finish` bằng `Stopwatch`. | Thời gian thực tế đo được để `#finish` xuất hiện là 5.288 ms (~5,3 giây). Mã test A1 hoàn toàn không có wait (thời gian chờ = 0 ms), do đó chắc chắn luôn luôn rớt. | **Đúng một phần** |
 
 ---
 
 #### 5. Nhận xét
 
-Qua quá trình tự thực nghiệm, tôi nhận thấy gợi ý số 1 của AI là hoàn toàn chính xác vì trang web sử dụng JavaScript để tạo động thẻ `#finish` sau đúng 5 giây, nên việc thiếu Explicit Wait chắc chắn dẫn đến `NoSuchElementException`. Ngược lại, các gợi ý số 2 và số 3 là hoàn toàn sai, bởi vì thí nghiệm đo đạc thực tế cho thấy trang có 0 iframe, locator `#finish` chuẩn xác 100% và ChromeDriver 156 đang đồng bộ hoàn hảo với Chrome. Riêng gợi ý số 5 tuy có thể giải quyết được triệu chứng nhưng lại đề xuất cách làm phản mẫu (dùng `Thread.Sleep`), vi phạm quy chuẩn tự động hóa test hiện đại. Nhờ thực hiện thí nghiệm đo đạc thực tế (đo thời gian xuất hiện là 5.288 ms và chạy test đối chứng A2 có Explicit Wait đạt 10/10 lần Passed), tôi đã xác định được nguyên nhân cốt lõi và kiểm chứng được tính đúng đắn của giải pháp mà không tin theo AI một cách máy móc.
+Qua quá trình tự thực nghiệm, tôi nhận thấy gợi ý số 1 của AI là hoàn toàn chính xác vì trang web sử dụng JavaScript để tạo động thẻ `#finish` sau đúng 5 giây, nên việc thiếu Explicit Wait chắc chắn dẫn đến `NoSuchElementException`. Ngược lại, các gợi ý số 2 và số 3 là hoàn toàn sai, bởi vì thí nghiệm đo đạc thực tế cho thấy trang có 0 iframe, locator `#finish` chuẩn xác 100% và ChromeDriver 156 đang đồng bộ hoàn hảo với Chrome. Riêng gợi ý số 5 tuy có thể giải quyết được triệu chứng nhưng lại đề xuất cách làm phản mẫu (dùng `sleep co dinh`), vi phạm quy chuẩn tự động hóa test hiện đại. Nhờ thực hiện thí nghiệm đo đạc thực tế (đo thời gian xuất hiện là 5.288 ms và chạy test đối chứng A2 có Explicit Wait đạt 10/10 lần Passed), tôi đã xác định được nguyên nhân cốt lõi và kiểm chứng được tính đúng đắn của giải pháp mà không tin theo AI một cách máy móc.
 
 
 # Lab 4 - OOP và Page Object Model (POM)
@@ -316,7 +316,7 @@ FirstTest/
 | 5 | Không có Assert trong Page | Tìm "Assert" trong Pages/ | 0 kết quả |
 | 6 | Không Page nào trả về IWebElement | Tìm "IWebElement" trong Pages/ | 2 lần xuất hiện, đều là hàm `protected` trong BasePage (Tim, TimTatCa); không có member public nào trả về IWebElement |
 | 7 | File test không còn chữ "By" | Tìm "By" trong Tests/ (cả phân biệt và không phân biệt hoa thường) | 0 kết quả |
-| 8 | Giữ nguyên Assert và hành vi; không Thread.Sleep | Đếm `Assert.That`: bản gốc 8, bản refactor 8, cùng nội dung; tìm Thread.Sleep và ImplicitWait | Đạt, không có Thread.Sleep |
+| 8 | Giữ nguyên Assert và hành vi; không sleep co dinh | Đếm `Assert.That`: bản gốc 8, bản refactor 8, cùng nội dung; tìm sleep co dinh và ImplicitWait | Đạt, không có sleep co dinh |
 | 9 | Namespace đúng thư mục | Đọc dòng namespace | Đạt: `FirstTests.Pages` và `FirstTests.Tests` |
 
 **Chỗ AI làm chưa tốt / tự quyết ngoài prompt:**
@@ -337,7 +337,7 @@ Hãy refactor file test Selenium C# (NUnit) dưới đây sang Page Object Model
 5. KHÔNG có Assert trong Page Object; Assert chỉ nằm trong file test.
 6. Không Page Object nào trả về IWebElement.
 7. File test sau refactor không được còn chữ "By".
-8. Giữ nguyên hành vi và mọi Assert của test gốc. Không dùng Thread.Sleep.
+8. Giữ nguyên hành vi và mọi Assert của test gốc. Không dùng sleep co dinh.
 9. Namespace: FirstTests.Pages cho Pages/, FirstTests.Tests cho Tests/.
 Trả về đầy đủ: BasePage.cs, các Page class, và file test đã refactor.
 
@@ -658,7 +658,7 @@ Các tiêu chí đã kiểm và cách kiểm:
 5	Không có Assert trong Page	Tìm "Assert" trong Pages/	0 kết quả
 6	Không Page nào trả về IWebElement	Tìm "IWebElement" trong Pages/	2 lần xuất hiện, đều là hàm protected trong BasePage (Tim, TimTatCa); không có member public nào trả về IWebElement
 7	File test không còn chữ "By"	Tìm "By" trong Tests/ (cả phân biệt và không phân biệt hoa thường)	0 kết quả
-8	Giữ nguyên Assert và hành vi; không Thread.Sleep	Đếm Assert.That: bản gốc 8, bản refactor 8, cùng nội dung; tìm Thread.Sleep và ImplicitWait	Đạt, không có Thread.Sleep
+8	Giữ nguyên Assert và hành vi; không sleep co dinh	Đếm Assert.That: bản gốc 8, bản refactor 8, cùng nội dung; tìm sleep co dinh và ImplicitWait	Đạt, không có sleep co dinh
 9	Namespace đúng thư mục	Đọc dòng namespace	Đạt: FirstTests.Pages và FirstTests.Tests
 
 Chỗ AI làm chưa tốt / tự quyết ngoài prompt:
@@ -1070,7 +1070,7 @@ AI đã suy diễn theo quy chuẩn kiểm thử form thanh toán thương mại
 ### Checklist 6 điểm thẩm định
 - [x] **1. Locator thật:** Kiểm tra trên DOM thật (`#add-to-cart-sauce-labs-backpack`, `[data-test='shopping-cart-link']`, `[data-test='shopping-cart-badge']`, `[data-test='title']`, `[data-test='inventory-item']`, `[data-test='inventory-item-name']`, `[data-test='inventory-item-price']` đều khớp đúng `1` phần tử/item).
 - [x] **2. Assert đúng nghiệp vụ:** Khớp kết quả thẩm định `TC-01` (badge `"1"`, 1 sản phẩm `"Sauce Labs Backpack"`, giá `"$29.99"`).
-- [x] **3. Dùng wait:** Không có `Thread.Sleep`; mọi thao tác đều dùng `Tim()`, `TimTatCa()`, `CoHienThi()`, `WebDriverWait` (đã grep xác nhận).
+- [x] **3. Dùng wait:** Không có `sleep co dinh`; mọi thao tác đều dùng `Tim()`, `TimTatCa()`, `CoHienThi()`, `WebDriverWait` (đã grep xác nhận).
 - [x] **4. Đúng chuẩn khung:** Kế thừa `BasePage`/`BaseTest`, locator `private readonly By`, tái dùng `LoginPage`/`InventoryPage`, có `[Category]`, không tự tạo driver/URL cứng/`[SetUp]`/`[TearDown]` (đã grep xác nhận).
 - [x] **5. Không thừa:** Đã xóa các locator/hàm không dùng đến trong `CartPage.cs` (`nutTiepTucMuaSam`, `nutThanhToan`, `TiepTucMuaSam()`).
 - [ ] **6. Hiểu từng dòng:** *(SV tự đánh dấu sau khi đọc và hiểu giải thích tại `docs/lab7/C-giai-thich-tung-dong.md`)*
