@@ -1,45 +1,24 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<TestRun id="8b03c6ed-2191-4d98-b3e9-11e410a4543d" name="Admin@ADMIN 2026-11-29 13:53:04" runUser="ADMIN\Admin" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
-  <Times creation="2026-11-29T13:53:04.8659242+07:00" queuing="2026-11-29T13:53:04.8659246+07:00" start="2026-11-29T13:52:51.1729449+07:00" finish="2026-11-29T13:54:10.8374131+07:00" />
-  <TestSettings name="default" id="9627f895-49f0-444b-b33a-b5c8b81c9c7d">
-    <Deployment runDeploymentRoot="Admin_ADMIN_2026-11-29_13_53_04" />
+<TestRun id="41cd71f8-0d93-463d-a872-e116e691a96e" name="Admin@ADMIN 2026-11-30 09:27:14" runUser="ADMIN\Admin" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-11-30T09:27:14.1285627+07:00" queuing="2026-11-30T09:27:14.1285632+07:00" start="2026-11-30T09:26:57.7651229+07:00" finish="2026-11-30T09:28:19.8952176+07:00" />
+  <TestSettings name="default" id="b227e159-ecc9-4d1f-bdbc-7cc30a09f089">
+    <Deployment runDeploymentRoot="Admin_ADMIN_2026-11-30_09_27_14" />
   </TestSettings>
   <Results>
-    <UnitTestResult executionId="473ea3ae-3f26-4bee-927b-6bcb1ca31766" testId="e3a54632-7a7a-cc30-eb9c-a561636f429a" testName="PartC_JsConfirm_DismissAndAssertResult" computerName="ADMIN" duration="00:00:11.4070390" startTime="2026-11-29T13:53:11.9649642+07:00" endTime="2026-11-29T13:53:23.3720063+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="473ea3ae-3f26-4bee-927b-6bcb1ca31766" />
-    <UnitTestResult executionId="a64453e6-3cb3-4cb5-a49a-68a3d0b15ce4" testId="45e1dbde-d4d7-3105-b28e-5071b200337d" testName="DangNhap_05_user_khong_ton_tai" computerName="ADMIN" duration="00:00:06.9218810" startTime="2026-11-29T13:53:39.3037688+07:00" endTime="2026-11-29T13:53:46.2256492+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a64453e6-3cb3-4cb5-a49a-68a3d0b15ce4" />
-    <UnitTestResult executionId="b5ab488c-0f77-4e3d-ab8b-9ac45dc42f63" testId="b1c40317-3dd1-34c6-ec06-aa02c5faf350" testName="DangNhap_10__OR_1_1_" computerName="ADMIN" duration="00:00:04.4105060" startTime="2026-11-29T13:54:02.4612740+07:00" endTime="2026-11-29T13:54:06.8717802+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b5ab488c-0f77-4e3d-ab8b-9ac45dc42f63" />
-    <UnitTestResult executionId="2bcdcb7e-b3b0-49bb-ac31-79cb2e84016c" testId="ba4dcfd0-1766-6021-2177-798a5792a212" testName="DangNhap_04_standard_user" computerName="ADMIN" duration="00:00:07.4077260" startTime="2026-11-29T13:53:31.8958254+07:00" endTime="2026-11-29T13:53:39.3035519+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2bcdcb7e-b3b0-49bb-ac31-79cb2e84016c" />
-    <UnitTestResult executionId="1221a517-c7cf-4808-b5be-9db42b085e7c" testId="298f5a97-22ff-7c22-5df0-2bb13755a32c" testName="ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi(&quot;An&quot;,&quot;Le&quot;,&quot;&quot;,&quot;Error: Postal Code is required&quot;)" computerName="ADMIN" duration="00:00:07.8641150" startTime="2026-11-29T13:53:15.5541378+07:00" endTime="2026-11-29T13:53:23.4182523+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1221a517-c7cf-4808-b5be-9db42b085e7c" />
-    <UnitTestResult executionId="cfdb32ff-7212-4e1d-8227-4e914a854a60" testId="04c72603-433f-c689-28f1-8066c7e9abdc" testName="ThemNhieuSanPhamVaoGio_HienThiDungSoLuongVaGia" computerName="ADMIN" duration="00:00:12.1285480" startTime="2026-11-29T13:52:52.7524733+07:00" endTime="2026-11-29T13:53:04.8810212+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="cfdb32ff-7212-4e1d-8227-4e914a854a60" />
-    <UnitTestResult executionId="b67bc1f7-4500-4dea-9df5-25c5afc002f1" testId="9b134553-a79b-0fdc-ace7-65ad92562e74" testName="DangNhap_07_standard_user" computerName="ADMIN" duration="00:00:03.2646040" startTime="2026-11-29T13:53:51.2171512+07:00" endTime="2026-11-29T13:53:54.4817554+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b67bc1f7-4500-4dea-9df5-25c5afc002f1" />
-    <UnitTestResult executionId="ee0a8844-ebf2-44ae-a57d-94b69e857c6d" testId="e9e2ac7f-0766-c32b-a786-18987047673f" testName="PartC_JsPrompt_SendKeysAcceptAndAssertResult" computerName="ADMIN" duration="00:00:09.2048089" startTime="2026-11-29T13:53:23.3722102+07:00" endTime="2026-11-29T13:53:32.5770191+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ee0a8844-ebf2-44ae-a57d-94b69e857c6d" />
-    <UnitTestResult executionId="27ba7cb2-8b6c-4968-abcc-e8b7937db78e" testId="b00a7ffc-7b24-838f-91d0-fc23882e359e" testName="DangNhap_08_Rong" computerName="ADMIN" duration="00:00:02.8176220" startTime="2026-11-29T13:53:54.4819162+07:00" endTime="2026-11-29T13:53:57.2995379+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="27ba7cb2-8b6c-4968-abcc-e8b7937db78e" />
-    <UnitTestResult executionId="ceade53c-5b2e-4564-ba99-9b3c07ee3a2d" testId="a6a73419-8144-2078-913a-e534770cb919" testName="ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi(&quot;&quot;,&quot;Le&quot;,&quot;70000&quot;,&quot;Error: First Name is required&quot;)" computerName="ADMIN" duration="00:00:12.3103760" startTime="2026-11-29T13:52:52.7526057+07:00" endTime="2026-11-29T13:53:05.0629801+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ceade53c-5b2e-4564-ba99-9b3c07ee3a2d" />
-    <UnitTestResult executionId="6db29b4c-c1c9-4058-89bd-63bed60452b3" testId="c9ab2132-3025-9494-77a6-6413aaae2c6a" testName="ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi(&quot;An&quot;,&quot;&quot;,&quot;70000&quot;,&quot;Error: Last Name is required&quot;)" computerName="ADMIN" duration="00:00:10.4906370" startTime="2026-11-29T13:53:05.0632186+07:00" endTime="2026-11-29T13:53:15.5538548+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6db29b4c-c1c9-4058-89bd-63bed60452b3" />
-    <UnitTestResult executionId="044a0619-aabf-4b0b-988d-8e8f5f8bfd06" testId="6488e9a0-e51b-11ad-f639-75896887dcd1" testName="DangNhap_09__standard_user_" computerName="ADMIN" duration="00:00:05.1615529" startTime="2026-11-29T13:53:57.2995838+07:00" endTime="2026-11-29T13:54:02.4611347+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="044a0619-aabf-4b0b-988d-8e8f5f8bfd06" />
-    <UnitTestResult executionId="2339ccd1-27c2-44dc-a7bd-9f51d97a7a5a" testId="af3cb609-3e21-c7b1-5b23-aa1aa6359406" testName="ThemSanPhamVaoGio_SauceLabsBackpack_HienThiDungTrongGioHang" computerName="ADMIN" duration="00:00:10.4947340" startTime="2026-11-29T13:53:04.8911859+07:00" endTime="2026-11-29T13:53:15.3859203+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2339ccd1-27c2-44dc-a7bd-9f51d97a7a5a" />
-    <UnitTestResult executionId="79772f69-3784-430a-b4b8-cf6d46cad8e7" testId="33925f7c-156c-d1d3-593f-dbaf35c2a311" testName="ThanhToan_ThongTinHopLe_HoanTatDonHang" computerName="ADMIN" duration="00:00:20.8841960" startTime="2026-11-29T13:53:23.4186990+07:00" endTime="2026-11-29T13:53:44.3028947+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="79772f69-3784-430a-b4b8-cf6d46cad8e7" />
-    <UnitTestResult executionId="3a3fbe5f-bd7b-4f95-826c-cc465ae49103" testId="63d30012-a982-0911-f775-17ad435f5a7b" testName="Menu_DangXuat_QuayVeTrangDangNhap" computerName="ADMIN" duration="00:00:08.6107830" startTime="2026-11-29T13:53:23.2803864+07:00" endTime="2026-11-29T13:53:31.8911697+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3a3fbe5f-bd7b-4f95-826c-cc465ae49103" />
-    <UnitTestResult executionId="e50953ce-d9a3-49ea-bdc9-5313622ce70b" testId="dc77ec37-0df0-40ab-d66f-d9464b9de8a9" testName="SortProducts_PriceLowToHigh_PricesAreSortedAscending" computerName="ADMIN" duration="00:00:07.4511510" startTime="2026-11-29T13:53:31.8921841+07:00" endTime="2026-11-29T13:53:39.3433363+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e50953ce-d9a3-49ea-bdc9-5313622ce70b">
+    <UnitTestResult executionId="c2c87d3a-d68c-4d90-baba-9f73b15af5fb" testId="e9e2ac7f-0766-c32b-a786-18987047673f" testName="PartC_JsPrompt_SendKeysAcceptAndAssertResult" computerName="ADMIN" duration="00:00:10.4991580" startTime="2026-11-30T09:27:25.1170227+07:00" endTime="2026-11-30T09:27:35.6161803+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c2c87d3a-d68c-4d90-baba-9f73b15af5fb" />
+    <UnitTestResult executionId="a97577bf-075c-4c10-8091-785476e50b10" testId="a6a73419-8144-2078-913a-e534770cb919" testName="ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi(&quot;&quot;,&quot;Le&quot;,&quot;70000&quot;,&quot;Error: First Name is required&quot;)" computerName="ADMIN" duration="00:00:14.6713410" startTime="2026-11-30T09:26:59.6450165+07:00" endTime="2026-11-30T09:27:14.3163566+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a97577bf-075c-4c10-8091-785476e50b10" />
+    <UnitTestResult executionId="a48e1ca6-7f55-41c1-b92c-b08da5232696" testId="298f5a97-22ff-7c22-5df0-2bb13755a32c" testName="ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi(&quot;An&quot;,&quot;Le&quot;,&quot;&quot;,&quot;Error: Postal Code is required&quot;)" computerName="ADMIN" duration="00:00:10.2429020" startTime="2026-11-30T09:27:25.7216038+07:00" endTime="2026-11-30T09:27:35.9645048+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a48e1ca6-7f55-41c1-b92c-b08da5232696" />
+    <UnitTestResult executionId="f7a3079b-62e6-4a6f-bc68-1f377b5ecaf7" testId="9b134553-a79b-0fdc-ace7-65ad92562e74" testName="DangNhap_07_standard_user" computerName="ADMIN" duration="00:00:03.8219030" startTime="2026-11-30T09:28:03.2219691+07:00" endTime="2026-11-30T09:28:07.0438715+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f7a3079b-62e6-4a6f-bc68-1f377b5ecaf7" />
+    <UnitTestResult executionId="c2b9596c-5d3e-49a7-b654-8f2c3c33862f" testId="33925f7c-156c-d1d3-593f-dbaf35c2a311" testName="ThanhToan_ThongTinHopLe_HoanTatDonHang" computerName="ADMIN" duration="00:00:25.8068980" startTime="2026-11-30T09:27:35.9647231+07:00" endTime="2026-11-30T09:28:01.7716209+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c2b9596c-5d3e-49a7-b654-8f2c3c33862f" />
+    <UnitTestResult executionId="f4e882f9-19f1-478f-85ce-c2fb6f2cfd99" testId="63d30012-a982-0911-f775-17ad435f5a7b" testName="Menu_DangXuat_QuayVeTrangDangNhap" computerName="ADMIN" duration="00:00:09.6944579" startTime="2026-11-30T09:27:35.6692074+07:00" endTime="2026-11-30T09:27:45.3636652+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f4e882f9-19f1-478f-85ce-c2fb6f2cfd99" />
+    <UnitTestResult executionId="527863a5-4b5c-4faf-b1fc-e212338267fb" testId="ba4dcfd0-1766-6021-2177-798a5792a212" testName="DangNhap_04_standard_user" computerName="ADMIN" duration="00:00:06.6428910" startTime="2026-11-30T09:27:44.7301577+07:00" endTime="2026-11-30T09:27:51.3730512+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="527863a5-4b5c-4faf-b1fc-e212338267fb" />
+    <UnitTestResult executionId="aab3d9d8-7552-402e-9255-4c64ce095629" testId="b00a7ffc-7b24-838f-91d0-fc23882e359e" testName="DangNhap_08_Rong" computerName="ADMIN" duration="00:00:03.0952829" startTime="2026-11-30T09:28:07.0439159+07:00" endTime="2026-11-30T09:28:10.1391981+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="aab3d9d8-7552-402e-9255-4c64ce095629" />
+    <UnitTestResult executionId="4fce6f7d-9215-46a3-91e0-b63548d5eaab" testId="dc77ec37-0df0-40ab-d66f-d9464b9de8a9" testName="SortProducts_PriceLowToHigh_PricesAreSortedAscending" computerName="ADMIN" duration="00:00:06.1043329" startTime="2026-11-30T09:27:45.3652429+07:00" endTime="2026-11-30T09:27:51.4695759+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4fce6f7d-9215-46a3-91e0-b63548d5eaab">
       <Output>
         <StdOut>Danh sách giá sau khi sắp xếp Low to High: 7.99, 9.99, 15.99, 15.99, 29.99, 49.99</StdOut>
       </Output>
     </UnitTestResult>
-    <UnitTestResult executionId="872fb841-7834-4b16-adff-280197783058" testId="8bd30b05-d0ed-eeee-ee78-982223f51a95" testName="PartC_TinyMceIframe_WriteTextAndSwitchBack" computerName="ADMIN" duration="00:00:11.7729540" startTime="2026-11-29T13:53:32.5776543+07:00" endTime="2026-11-29T13:53:44.3506080+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="872fb841-7834-4b16-adff-280197783058" />
-    <UnitTestResult executionId="58f2617f-5029-4829-aebc-d7aaa693dd02" testId="3a7d18da-cec9-2782-9143-60ce4e944bdf" testName="DangNhap_03_locked_out_user" computerName="ADMIN" duration="00:00:08.4800680" startTime="2026-11-29T13:53:23.4148639+07:00" endTime="2026-11-29T13:53:31.8949311+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="58f2617f-5029-4829-aebc-d7aaa693dd02" />
-    <UnitTestResult executionId="aa114861-64c9-40db-b07e-72b8702c0966" testId="bf6c2197-bcc1-6bb2-7931-5b4b45681a5b" testName="DangNhap_02_problem_user" computerName="ADMIN" duration="00:00:08.1103890" startTime="2026-11-29T13:53:15.3042665+07:00" endTime="2026-11-29T13:53:23.4146543+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="aa114861-64c9-40db-b07e-72b8702c0966" />
-    <UnitTestResult executionId="0443ee7e-4555-4a5a-8b27-f6beb53a9778" testId="eff8a6db-96ea-a1c3-1957-2739b1b41d4f" testName="DangNhap_11_visual_user" computerName="ADMIN" duration="00:00:03.8228240" startTime="2026-11-29T13:54:06.8719524+07:00" endTime="2026-11-29T13:54:10.6947780+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0443ee7e-4555-4a5a-8b27-f6beb53a9778" />
-    <UnitTestResult executionId="e05c2b84-0952-4f89-a6d4-a74374ff79c8" testId="8b2e1b91-bd4c-b96f-f0b2-0f5678837c89" testName="PartC_JsAlert_AcceptAndAssertResult" computerName="ADMIN" duration="00:00:19.1884180" startTime="2026-11-29T13:52:52.7524767+07:00" endTime="2026-11-29T13:53:11.9408940+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e05c2b84-0952-4f89-a6d4-a74374ff79c8" />
-    <UnitTestResult executionId="a037c7ac-f873-4393-b3f7-0662abcea6ba" testId="9583bf40-41b9-4005-5312-eaba38a7e5fa" testName="PartA_CoWait_Pass" computerName="ADMIN" duration="00:00:12.9446960" startTime="2026-11-29T13:53:44.3033365+07:00" endTime="2026-11-29T13:53:57.2480324+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a037c7ac-f873-4393-b3f7-0662abcea6ba" />
-    <UnitTestResult executionId="d73882ee-9b63-4a55-b17f-f004b38d593d" testId="84b21758-ae14-e96f-2c3e-2ebfd741cf80" testName="OpenExampleSite_TitleIsCorrect" computerName="ADMIN" duration="00:00:05.0417080" startTime="2026-11-29T13:53:39.3439109+07:00" endTime="2026-11-29T13:53:44.3856187+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d73882ee-9b63-4a55-b17f-f004b38d593d">
-      <Output>
-        <StdOut>Tiêu đề trang: Example Domain</StdOut>
-      </Output>
-    </UnitTestResult>
-    <UnitTestResult executionId="4e26a27a-c042-43fb-ac88-5726fadc7a36" testId="41c0ad79-e276-a62f-d14d-e732616c611a" testName="XoaSanPhamKhoiGio_CapNhatBadgeVaDanhSach" computerName="ADMIN" duration="00:00:07.8884620" startTime="2026-11-29T13:53:15.3860690+07:00" endTime="2026-11-29T13:53:23.2745306+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4e26a27a-c042-43fb-ac88-5726fadc7a36" />
-    <UnitTestResult executionId="239dff92-a7c6-41d4-a17a-b00176aaf39b" testId="e55ce0d3-d439-7b3a-23a3-a17a7e415b1c" testName="DangNhap_06_Rong" computerName="ADMIN" duration="00:00:04.9912680" startTime="2026-11-29T13:53:46.2257002+07:00" endTime="2026-11-29T13:53:51.2169683+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="239dff92-a7c6-41d4-a17a-b00176aaf39b" />
-    <UnitTestResult executionId="1cc27d39-6ed5-4614-9aff-183a8402f430" testId="c5234070-95fa-b345-8269-08a90a115ea5" testName="DangNhap_01_standard_user" computerName="ADMIN" duration="00:00:10.5312900" startTime="2026-11-29T13:53:04.7729070+07:00" endTime="2026-11-29T13:53:15.3041962+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1cc27d39-6ed5-4614-9aff-183a8402f430" />
-    <UnitTestResult executionId="e59ce0e4-d336-41f1-8a6b-fbb6c3cbf79f" testId="e1912f6a-e155-a9c1-cd06-65b671d5244a" testName="CollectProducts_PrintsAndAssertsDetails" computerName="ADMIN" duration="00:00:12.0151970" startTime="2026-11-29T13:52:52.7524939+07:00" endTime="2026-11-29T13:53:04.7674601+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e59ce0e4-d336-41f1-8a6b-fbb6c3cbf79f">
+    <UnitTestResult executionId="0f00ef2e-1216-447d-9a47-281d9dbaeb6b" testId="e1912f6a-e155-a9c1-cd06-65b671d5244a" testName="CollectProducts_PrintsAndAssertsDetails" computerName="ADMIN" duration="00:00:14.6794330" startTime="2026-11-30T09:26:59.6448757+07:00" endTime="2026-11-30T09:27:14.3243087+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0f00ef2e-1216-447d-9a47-281d9dbaeb6b">
       <Output>
         <StdOut>Sản phẩm: Sauce Labs Backpack | Giá: $29.99&#xD;
 Sản phẩm: Sauce Labs Bike Light | Giá: $9.99&#xD;
@@ -49,145 +28,166 @@ Sản phẩm: Sauce Labs Onesie | Giá: $7.99&#xD;
 Sản phẩm: Test.allTheThings() T-Shirt (Red) | Giá: $15.99</StdOut>
       </Output>
     </UnitTestResult>
+    <UnitTestResult executionId="1fc28689-39f2-4e63-9b10-6a69e0097e0f" testId="c5234070-95fa-b345-8269-08a90a115ea5" testName="DangNhap_01_standard_user" computerName="ADMIN" duration="00:00:10.7346280" startTime="2026-11-30T09:27:14.3371805+07:00" endTime="2026-11-30T09:27:25.0718088+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1fc28689-39f2-4e63-9b10-6a69e0097e0f" />
+    <UnitTestResult executionId="00d4627c-46a2-4363-8f3e-37bfc1cbc69e" testId="9583bf40-41b9-4005-5312-eaba38a7e5fa" testName="PartA_CoWait_Pass" computerName="ADMIN" duration="00:00:13.8716340" startTime="2026-11-30T09:27:51.4706214+07:00" endTime="2026-11-30T09:28:05.3422557+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="00d4627c-46a2-4363-8f3e-37bfc1cbc69e" />
+    <UnitTestResult executionId="1a3375df-1388-4c8e-b57a-0a396d570570" testId="84b21758-ae14-e96f-2c3e-2ebfd741cf80" testName="OpenExampleSite_TitleIsCorrect" computerName="ADMIN" duration="00:00:08.1380670" startTime="2026-11-30T09:27:51.1746240+07:00" endTime="2026-11-30T09:27:59.3126904+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1a3375df-1388-4c8e-b57a-0a396d570570">
+      <Output>
+        <StdOut>Tiêu đề trang: Example Domain</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="c6ed834c-9a6f-4559-ba0d-1802b15ad86a" testId="8bd30b05-d0ed-eeee-ee78-982223f51a95" testName="PartC_TinyMceIframe_WriteTextAndSwitchBack" computerName="ADMIN" duration="00:00:15.5543370" startTime="2026-11-30T09:27:35.6198731+07:00" endTime="2026-11-30T09:27:51.1742115+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c6ed834c-9a6f-4559-ba0d-1802b15ad86a" />
+    <UnitTestResult executionId="654553fd-b230-4df8-aff8-7b45874db3ae" testId="6488e9a0-e51b-11ad-f639-75896887dcd1" testName="DangNhap_09__standard_user_" computerName="ADMIN" duration="00:00:03.5113760" startTime="2026-11-30T09:28:10.1392470+07:00" endTime="2026-11-30T09:28:13.6506224+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="654553fd-b230-4df8-aff8-7b45874db3ae" />
+    <UnitTestResult executionId="30d51cff-efc6-48f4-89b4-7b1b393ebc8b" testId="e55ce0d3-d439-7b3a-23a3-a17a7e415b1c" testName="DangNhap_06_Rong" computerName="ADMIN" duration="00:00:03.6107090" startTime="2026-11-30T09:27:59.6112072+07:00" endTime="2026-11-30T09:28:03.2219171+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="30d51cff-efc6-48f4-89b4-7b1b393ebc8b" />
+    <UnitTestResult executionId="c1fe6c5a-5ba1-4d4b-8c41-de7aa9b914d8" testId="e3a54632-7a7a-cc30-eb9c-a561636f429a" testName="PartC_JsConfirm_DismissAndAssertResult" computerName="ADMIN" duration="00:00:10.8847200" startTime="2026-11-30T09:27:14.2321554+07:00" endTime="2026-11-30T09:27:25.1168749+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c1fe6c5a-5ba1-4d4b-8c41-de7aa9b914d8" />
+    <UnitTestResult executionId="d12132e2-2406-4001-8ca4-41f95ae3064c" testId="bf6c2197-bcc1-6bb2-7931-5b4b45681a5b" testName="DangNhap_02_problem_user" computerName="ADMIN" duration="00:00:10.6469710" startTime="2026-11-30T09:27:25.0719135+07:00" endTime="2026-11-30T09:27:35.7188837+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d12132e2-2406-4001-8ca4-41f95ae3064c" />
+    <UnitTestResult executionId="7058f6a8-ec61-4bda-ba2b-f44b69ae88b8" testId="45e1dbde-d4d7-3105-b28e-5071b200337d" testName="DangNhap_05_user_khong_ton_tai" computerName="ADMIN" duration="00:00:08.2341890" startTime="2026-11-30T09:27:51.3768492+07:00" endTime="2026-11-30T09:27:59.6110385+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7058f6a8-ec61-4bda-ba2b-f44b69ae88b8" />
+    <UnitTestResult executionId="176b764f-efcf-479a-97cc-4ef6954be011" testId="c9ab2132-3025-9494-77a6-6413aaae2c6a" testName="ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi(&quot;An&quot;,&quot;&quot;,&quot;70000&quot;,&quot;Error: Last Name is required&quot;)" computerName="ADMIN" duration="00:00:11.4049870" startTime="2026-11-30T09:27:14.3165660+07:00" endTime="2026-11-30T09:27:25.7215520+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="176b764f-efcf-479a-97cc-4ef6954be011" />
+    <UnitTestResult executionId="0e3d68d5-35ed-4b30-800a-9f8605f6c3a8" testId="b1c40317-3dd1-34c6-ec06-aa02c5faf350" testName="DangNhap_10__OR_1_1_" computerName="ADMIN" duration="00:00:02.6980450" startTime="2026-11-30T09:28:13.6506735+07:00" endTime="2026-11-30T09:28:16.3487197+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0e3d68d5-35ed-4b30-800a-9f8605f6c3a8" />
+    <UnitTestResult executionId="8c071cf0-e187-4ab5-ace3-f6929cf7de38" testId="af3cb609-3e21-c7b1-5b23-aa1aa6359406" testName="ThemSanPhamVaoGio_SauceLabsBackpack_HienThiDungTrongGioHang" computerName="ADMIN" duration="00:00:11.3621540" startTime="2026-11-30T09:27:14.0466355+07:00" endTime="2026-11-30T09:27:25.4087892+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8c071cf0-e187-4ab5-ace3-f6929cf7de38" />
+    <UnitTestResult executionId="1f3ee2a8-d813-419d-86ff-79a8f99629ec" testId="8b2e1b91-bd4c-b96f-f0b2-0f5678837c89" testName="PartC_JsAlert_AcceptAndAssertResult" computerName="ADMIN" duration="00:00:14.5871710" startTime="2026-11-30T09:26:59.6448758+07:00" endTime="2026-11-30T09:27:14.2320468+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1f3ee2a8-d813-419d-86ff-79a8f99629ec" />
+    <UnitTestResult executionId="010a41f6-2344-4939-98ca-b2479a5f1ecd" testId="eff8a6db-96ea-a1c3-1957-2739b1b41d4f" testName="DangNhap_11_visual_user" computerName="ADMIN" duration="00:00:03.4062090" startTime="2026-11-30T09:28:16.3489089+07:00" endTime="2026-11-30T09:28:19.7551173+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="010a41f6-2344-4939-98ca-b2479a5f1ecd" />
+    <UnitTestResult executionId="0b8a1882-2610-41d8-820c-4e2478f45035" testId="41c0ad79-e276-a62f-d14d-e732616c611a" testName="XoaSanPhamKhoiGio_CapNhatBadgeVaDanhSach" computerName="ADMIN" duration="00:00:10.2536360" startTime="2026-11-30T09:27:25.4093515+07:00" endTime="2026-11-30T09:27:35.6629866+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0b8a1882-2610-41d8-820c-4e2478f45035" />
+    <UnitTestResult executionId="f26a8c9e-eab2-46de-acfa-2ab272ccac43" testId="3a7d18da-cec9-2782-9143-60ce4e944bdf" testName="DangNhap_03_locked_out_user" computerName="ADMIN" duration="00:00:09.0092000" startTime="2026-11-30T09:27:35.7190374+07:00" endTime="2026-11-30T09:27:44.7282374+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f26a8c9e-eab2-46de-acfa-2ab272ccac43" />
+    <UnitTestResult executionId="19c9ea34-d0bb-4ce6-a0a8-d690c7520da2" testId="04c72603-433f-c689-28f1-8066c7e9abdc" testName="ThemNhieuSanPhamVaoGio_HienThiDungSoLuongVaGia" computerName="ADMIN" duration="00:00:14.3975760" startTime="2026-11-30T09:26:59.6448975+07:00" endTime="2026-11-30T09:27:14.0421750+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="19c9ea34-d0bb-4ce6-a0a8-d690c7520da2" />
   </Results>
   <TestDefinitions>
     <UnitTest name="DangNhap_05_user_khong_ton_tai" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="45e1dbde-d4d7-3105-b28e-5071b200337d">
-      <Execution id="a64453e6-3cb3-4cb5-a49a-68a3d0b15ce4" />
+      <Execution id="7058f6a8-ec61-4bda-ba2b-f44b69ae88b8" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.LoginTests" name="DangNhap_05_user_khong_ton_tai" />
     </UnitTest>
     <UnitTest name="ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi(&quot;An&quot;,&quot;&quot;,&quot;70000&quot;,&quot;Error: Last Name is required&quot;)" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="c9ab2132-3025-9494-77a6-6413aaae2c6a">
-      <Execution id="6db29b4c-c1c9-4058-89bd-63bed60452b3" />
+      <Execution id="176b764f-efcf-479a-97cc-4ef6954be011" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.CheckoutTests" name="ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi(&quot;An&quot;,&quot;&quot;,&quot;70000&quot;,&quot;Error: Last Name is required&quot;)" />
     </UnitTest>
     <UnitTest name="ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi(&quot;An&quot;,&quot;Le&quot;,&quot;&quot;,&quot;Error: Postal Code is required&quot;)" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="298f5a97-22ff-7c22-5df0-2bb13755a32c">
-      <Execution id="1221a517-c7cf-4808-b5be-9db42b085e7c" />
+      <Execution id="a48e1ca6-7f55-41c1-b92c-b08da5232696" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.CheckoutTests" name="ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi(&quot;An&quot;,&quot;Le&quot;,&quot;&quot;,&quot;Error: Postal Code is required&quot;)" />
     </UnitTest>
-    <UnitTest name="PartC_TinyMceIframe_WriteTextAndSwitchBack" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="8bd30b05-d0ed-eeee-ee78-982223f51a95">
-      <Execution id="872fb841-7834-4b16-adff-280197783058" />
-      <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.AlertIframeTests" name="PartC_TinyMceIframe_WriteTextAndSwitchBack" />
-    </UnitTest>
     <UnitTest name="ThanhToan_ThongTinHopLe_HoanTatDonHang" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="33925f7c-156c-d1d3-593f-dbaf35c2a311">
-      <Execution id="79772f69-3784-430a-b4b8-cf6d46cad8e7" />
+      <Execution id="c2b9596c-5d3e-49a7-b654-8f2c3c33862f" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.CheckoutTests" name="ThanhToan_ThongTinHopLe_HoanTatDonHang" />
     </UnitTest>
+    <UnitTest name="PartC_TinyMceIframe_WriteTextAndSwitchBack" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="8bd30b05-d0ed-eeee-ee78-982223f51a95">
+      <Execution id="c6ed834c-9a6f-4559-ba0d-1802b15ad86a" />
+      <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.AlertIframeTests" name="PartC_TinyMceIframe_WriteTextAndSwitchBack" />
+    </UnitTest>
     <UnitTest name="DangNhap_03_locked_out_user" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="3a7d18da-cec9-2782-9143-60ce4e944bdf">
-      <Execution id="58f2617f-5029-4829-aebc-d7aaa693dd02" />
+      <Execution id="f26a8c9e-eab2-46de-acfa-2ab272ccac43" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.LoginTests" name="DangNhap_03_locked_out_user" />
     </UnitTest>
     <UnitTest name="PartC_JsAlert_AcceptAndAssertResult" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="8b2e1b91-bd4c-b96f-f0b2-0f5678837c89">
-      <Execution id="e05c2b84-0952-4f89-a6d4-a74374ff79c8" />
+      <Execution id="1f3ee2a8-d813-419d-86ff-79a8f99629ec" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.AlertIframeTests" name="PartC_JsAlert_AcceptAndAssertResult" />
     </UnitTest>
     <UnitTest name="PartC_JsPrompt_SendKeysAcceptAndAssertResult" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="e9e2ac7f-0766-c32b-a786-18987047673f">
-      <Execution id="ee0a8844-ebf2-44ae-a57d-94b69e857c6d" />
+      <Execution id="c2c87d3a-d68c-4d90-baba-9f73b15af5fb" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.AlertIframeTests" name="PartC_JsPrompt_SendKeysAcceptAndAssertResult" />
     </UnitTest>
     <UnitTest name="DangNhap_11_visual_user" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="eff8a6db-96ea-a1c3-1957-2739b1b41d4f">
-      <Execution id="0443ee7e-4555-4a5a-8b27-f6beb53a9778" />
+      <Execution id="010a41f6-2344-4939-98ca-b2479a5f1ecd" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.LoginTests" name="DangNhap_11_visual_user" />
     </UnitTest>
     <UnitTest name="PartC_JsConfirm_DismissAndAssertResult" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="e3a54632-7a7a-cc30-eb9c-a561636f429a">
-      <Execution id="473ea3ae-3f26-4bee-927b-6bcb1ca31766" />
+      <Execution id="c1fe6c5a-5ba1-4d4b-8c41-de7aa9b914d8" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.AlertIframeTests" name="PartC_JsConfirm_DismissAndAssertResult" />
     </UnitTest>
     <UnitTest name="PartA_CoWait_Pass" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="9583bf40-41b9-4005-5312-eaba38a7e5fa">
-      <Execution id="a037c7ac-f873-4393-b3f7-0662abcea6ba" />
+      <Execution id="00d4627c-46a2-4363-8f3e-37bfc1cbc69e" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.WaitTests" name="PartA_CoWait_Pass" />
     </UnitTest>
     <UnitTest name="ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi(&quot;&quot;,&quot;Le&quot;,&quot;70000&quot;,&quot;Error: First Name is required&quot;)" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="a6a73419-8144-2078-913a-e534770cb919">
-      <Execution id="ceade53c-5b2e-4564-ba99-9b3c07ee3a2d" />
+      <Execution id="a97577bf-075c-4c10-8091-785476e50b10" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.CheckoutTests" name="ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi(&quot;&quot;,&quot;Le&quot;,&quot;70000&quot;,&quot;Error: First Name is required&quot;)" />
     </UnitTest>
     <UnitTest name="DangNhap_06_Rong" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="e55ce0d3-d439-7b3a-23a3-a17a7e415b1c">
-      <Execution id="239dff92-a7c6-41d4-a17a-b00176aaf39b" />
+      <Execution id="30d51cff-efc6-48f4-89b4-7b1b393ebc8b" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.LoginTests" name="DangNhap_06_Rong" />
     </UnitTest>
     <UnitTest name="ThemNhieuSanPhamVaoGio_HienThiDungSoLuongVaGia" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="04c72603-433f-c689-28f1-8066c7e9abdc">
-      <Execution id="cfdb32ff-7212-4e1d-8227-4e914a854a60" />
+      <Execution id="19c9ea34-d0bb-4ce6-a0a8-d690c7520da2" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.CartTests" name="ThemNhieuSanPhamVaoGio_HienThiDungSoLuongVaGia" />
     </UnitTest>
     <UnitTest name="DangNhap_04_standard_user" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="ba4dcfd0-1766-6021-2177-798a5792a212">
-      <Execution id="2bcdcb7e-b3b0-49bb-ac31-79cb2e84016c" />
+      <Execution id="527863a5-4b5c-4faf-b1fc-e212338267fb" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.LoginTests" name="DangNhap_04_standard_user" />
     </UnitTest>
     <UnitTest name="SortProducts_PriceLowToHigh_PricesAreSortedAscending" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="dc77ec37-0df0-40ab-d66f-d9464b9de8a9">
-      <Execution id="e50953ce-d9a3-49ea-bdc9-5313622ce70b" />
+      <Execution id="4fce6f7d-9215-46a3-91e0-b63548d5eaab" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.SortTests" name="SortProducts_PriceLowToHigh_PricesAreSortedAscending" />
     </UnitTest>
     <UnitTest name="DangNhap_02_problem_user" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="bf6c2197-bcc1-6bb2-7931-5b4b45681a5b">
-      <Execution id="aa114861-64c9-40db-b07e-72b8702c0966" />
+      <Execution id="d12132e2-2406-4001-8ca4-41f95ae3064c" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.LoginTests" name="DangNhap_02_problem_user" />
     </UnitTest>
     <UnitTest name="OpenExampleSite_TitleIsCorrect" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="84b21758-ae14-e96f-2c3e-2ebfd741cf80">
-      <Execution id="d73882ee-9b63-4a55-b17f-f004b38d593d" />
+      <Execution id="1a3375df-1388-4c8e-b57a-0a396d570570" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.Tests" name="OpenExampleSite_TitleIsCorrect" />
     </UnitTest>
     <UnitTest name="DangNhap_01_standard_user" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="c5234070-95fa-b345-8269-08a90a115ea5">
-      <Execution id="1cc27d39-6ed5-4614-9aff-183a8402f430" />
+      <Execution id="1fc28689-39f2-4e63-9b10-6a69e0097e0f" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.LoginTests" name="DangNhap_01_standard_user" />
     </UnitTest>
     <UnitTest name="XoaSanPhamKhoiGio_CapNhatBadgeVaDanhSach" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="41c0ad79-e276-a62f-d14d-e732616c611a">
-      <Execution id="4e26a27a-c042-43fb-ac88-5726fadc7a36" />
+      <Execution id="0b8a1882-2610-41d8-820c-4e2478f45035" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.CartTests" name="XoaSanPhamKhoiGio_CapNhatBadgeVaDanhSach" />
     </UnitTest>
     <UnitTest name="DangNhap_09__standard_user_" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="6488e9a0-e51b-11ad-f639-75896887dcd1">
-      <Execution id="044a0619-aabf-4b0b-988d-8e8f5f8bfd06" />
+      <Execution id="654553fd-b230-4df8-aff8-7b45874db3ae" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.LoginTests" name="DangNhap_09__standard_user_" />
     </UnitTest>
     <UnitTest name="DangNhap_08_Rong" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="b00a7ffc-7b24-838f-91d0-fc23882e359e">
-      <Execution id="27ba7cb2-8b6c-4968-abcc-e8b7937db78e" />
+      <Execution id="aab3d9d8-7552-402e-9255-4c64ce095629" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.LoginTests" name="DangNhap_08_Rong" />
     </UnitTest>
     <UnitTest name="DangNhap_07_standard_user" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="9b134553-a79b-0fdc-ace7-65ad92562e74">
-      <Execution id="b67bc1f7-4500-4dea-9df5-25c5afc002f1" />
+      <Execution id="f7a3079b-62e6-4a6f-bc68-1f377b5ecaf7" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.LoginTests" name="DangNhap_07_standard_user" />
     </UnitTest>
     <UnitTest name="ThemSanPhamVaoGio_SauceLabsBackpack_HienThiDungTrongGioHang" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="af3cb609-3e21-c7b1-5b23-aa1aa6359406">
-      <Execution id="2339ccd1-27c2-44dc-a7bd-9f51d97a7a5a" />
+      <Execution id="8c071cf0-e187-4ab5-ace3-f6929cf7de38" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.CartTests" name="ThemSanPhamVaoGio_SauceLabsBackpack_HienThiDungTrongGioHang" />
     </UnitTest>
     <UnitTest name="Menu_DangXuat_QuayVeTrangDangNhap" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="63d30012-a982-0911-f775-17ad435f5a7b">
-      <Execution id="3a3fbe5f-bd7b-4f95-826c-cc465ae49103" />
+      <Execution id="f4e882f9-19f1-478f-85ce-c2fb6f2cfd99" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.MenuTests" name="Menu_DangXuat_QuayVeTrangDangNhap" />
     </UnitTest>
     <UnitTest name="DangNhap_10__OR_1_1_" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="b1c40317-3dd1-34c6-ec06-aa02c5faf350">
-      <Execution id="b5ab488c-0f77-4e3d-ab8b-9ac45dc42f63" />
+      <Execution id="0e3d68d5-35ed-4b30-800a-9f8605f6c3a8" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.LoginTests" name="DangNhap_10__OR_1_1_" />
     </UnitTest>
     <UnitTest name="CollectProducts_PrintsAndAssertsDetails" storage="c:\users\admin\downloads\sof3091_lab1_nhom4_sd22301\firsttest\bin\debug\net10.0\firsttest.dll" id="e1912f6a-e155-a9c1-cd06-65b671d5244a">
-      <Execution id="e59ce0e4-d336-41f1-8a6b-fbb6c3cbf79f" />
+      <Execution id="0f00ef2e-1216-447d-9a47-281d9dbaeb6b" />
       <TestMethod codeBase="C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll" adapterTypeName="executor://nunit3testexecutor/" className="FirstTests.Tests.LoginTests" name="CollectProducts_PrintsAndAssertsDetails" />
     </UnitTest>
   </TestDefinitions>
   <TestEntries>
-    <TestEntry testId="e3a54632-7a7a-cc30-eb9c-a561636f429a" executionId="473ea3ae-3f26-4bee-927b-6bcb1ca31766" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="45e1dbde-d4d7-3105-b28e-5071b200337d" executionId="a64453e6-3cb3-4cb5-a49a-68a3d0b15ce4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="b1c40317-3dd1-34c6-ec06-aa02c5faf350" executionId="b5ab488c-0f77-4e3d-ab8b-9ac45dc42f63" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="ba4dcfd0-1766-6021-2177-798a5792a212" executionId="2bcdcb7e-b3b0-49bb-ac31-79cb2e84016c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="298f5a97-22ff-7c22-5df0-2bb13755a32c" executionId="1221a517-c7cf-4808-b5be-9db42b085e7c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="04c72603-433f-c689-28f1-8066c7e9abdc" executionId="cfdb32ff-7212-4e1d-8227-4e914a854a60" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="9b134553-a79b-0fdc-ace7-65ad92562e74" executionId="b67bc1f7-4500-4dea-9df5-25c5afc002f1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="e9e2ac7f-0766-c32b-a786-18987047673f" executionId="ee0a8844-ebf2-44ae-a57d-94b69e857c6d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="b00a7ffc-7b24-838f-91d0-fc23882e359e" executionId="27ba7cb2-8b6c-4968-abcc-e8b7937db78e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="a6a73419-8144-2078-913a-e534770cb919" executionId="ceade53c-5b2e-4564-ba99-9b3c07ee3a2d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="c9ab2132-3025-9494-77a6-6413aaae2c6a" executionId="6db29b4c-c1c9-4058-89bd-63bed60452b3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="6488e9a0-e51b-11ad-f639-75896887dcd1" executionId="044a0619-aabf-4b0b-988d-8e8f5f8bfd06" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="af3cb609-3e21-c7b1-5b23-aa1aa6359406" executionId="2339ccd1-27c2-44dc-a7bd-9f51d97a7a5a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="33925f7c-156c-d1d3-593f-dbaf35c2a311" executionId="79772f69-3784-430a-b4b8-cf6d46cad8e7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="63d30012-a982-0911-f775-17ad435f5a7b" executionId="3a3fbe5f-bd7b-4f95-826c-cc465ae49103" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="dc77ec37-0df0-40ab-d66f-d9464b9de8a9" executionId="e50953ce-d9a3-49ea-bdc9-5313622ce70b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="8bd30b05-d0ed-eeee-ee78-982223f51a95" executionId="872fb841-7834-4b16-adff-280197783058" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="3a7d18da-cec9-2782-9143-60ce4e944bdf" executionId="58f2617f-5029-4829-aebc-d7aaa693dd02" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="bf6c2197-bcc1-6bb2-7931-5b4b45681a5b" executionId="aa114861-64c9-40db-b07e-72b8702c0966" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="eff8a6db-96ea-a1c3-1957-2739b1b41d4f" executionId="0443ee7e-4555-4a5a-8b27-f6beb53a9778" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="8b2e1b91-bd4c-b96f-f0b2-0f5678837c89" executionId="e05c2b84-0952-4f89-a6d4-a74374ff79c8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="9583bf40-41b9-4005-5312-eaba38a7e5fa" executionId="a037c7ac-f873-4393-b3f7-0662abcea6ba" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="84b21758-ae14-e96f-2c3e-2ebfd741cf80" executionId="d73882ee-9b63-4a55-b17f-f004b38d593d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="41c0ad79-e276-a62f-d14d-e732616c611a" executionId="4e26a27a-c042-43fb-ac88-5726fadc7a36" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="e55ce0d3-d439-7b3a-23a3-a17a7e415b1c" executionId="239dff92-a7c6-41d4-a17a-b00176aaf39b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="c5234070-95fa-b345-8269-08a90a115ea5" executionId="1cc27d39-6ed5-4614-9aff-183a8402f430" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
-    <TestEntry testId="e1912f6a-e155-a9c1-cd06-65b671d5244a" executionId="e59ce0e4-d336-41f1-8a6b-fbb6c3cbf79f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e9e2ac7f-0766-c32b-a786-18987047673f" executionId="c2c87d3a-d68c-4d90-baba-9f73b15af5fb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a6a73419-8144-2078-913a-e534770cb919" executionId="a97577bf-075c-4c10-8091-785476e50b10" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="298f5a97-22ff-7c22-5df0-2bb13755a32c" executionId="a48e1ca6-7f55-41c1-b92c-b08da5232696" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9b134553-a79b-0fdc-ace7-65ad92562e74" executionId="f7a3079b-62e6-4a6f-bc68-1f377b5ecaf7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="33925f7c-156c-d1d3-593f-dbaf35c2a311" executionId="c2b9596c-5d3e-49a7-b654-8f2c3c33862f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="63d30012-a982-0911-f775-17ad435f5a7b" executionId="f4e882f9-19f1-478f-85ce-c2fb6f2cfd99" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ba4dcfd0-1766-6021-2177-798a5792a212" executionId="527863a5-4b5c-4faf-b1fc-e212338267fb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b00a7ffc-7b24-838f-91d0-fc23882e359e" executionId="aab3d9d8-7552-402e-9255-4c64ce095629" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="dc77ec37-0df0-40ab-d66f-d9464b9de8a9" executionId="4fce6f7d-9215-46a3-91e0-b63548d5eaab" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e1912f6a-e155-a9c1-cd06-65b671d5244a" executionId="0f00ef2e-1216-447d-9a47-281d9dbaeb6b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c5234070-95fa-b345-8269-08a90a115ea5" executionId="1fc28689-39f2-4e63-9b10-6a69e0097e0f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9583bf40-41b9-4005-5312-eaba38a7e5fa" executionId="00d4627c-46a2-4363-8f3e-37bfc1cbc69e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="84b21758-ae14-e96f-2c3e-2ebfd741cf80" executionId="1a3375df-1388-4c8e-b57a-0a396d570570" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8bd30b05-d0ed-eeee-ee78-982223f51a95" executionId="c6ed834c-9a6f-4559-ba0d-1802b15ad86a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6488e9a0-e51b-11ad-f639-75896887dcd1" executionId="654553fd-b230-4df8-aff8-7b45874db3ae" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e55ce0d3-d439-7b3a-23a3-a17a7e415b1c" executionId="30d51cff-efc6-48f4-89b4-7b1b393ebc8b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e3a54632-7a7a-cc30-eb9c-a561636f429a" executionId="c1fe6c5a-5ba1-4d4b-8c41-de7aa9b914d8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bf6c2197-bcc1-6bb2-7931-5b4b45681a5b" executionId="d12132e2-2406-4001-8ca4-41f95ae3064c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="45e1dbde-d4d7-3105-b28e-5071b200337d" executionId="7058f6a8-ec61-4bda-ba2b-f44b69ae88b8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c9ab2132-3025-9494-77a6-6413aaae2c6a" executionId="176b764f-efcf-479a-97cc-4ef6954be011" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b1c40317-3dd1-34c6-ec06-aa02c5faf350" executionId="0e3d68d5-35ed-4b30-800a-9f8605f6c3a8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="af3cb609-3e21-c7b1-5b23-aa1aa6359406" executionId="8c071cf0-e187-4ab5-ace3-f6929cf7de38" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8b2e1b91-bd4c-b96f-f0b2-0f5678837c89" executionId="1f3ee2a8-d813-419d-86ff-79a8f99629ec" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="eff8a6db-96ea-a1c3-1957-2739b1b41d4f" executionId="010a41f6-2344-4939-98ca-b2479a5f1ecd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="41c0ad79-e276-a62f-d14d-e732616c611a" executionId="0b8a1882-2610-41d8-820c-4e2478f45035" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3a7d18da-cec9-2782-9143-60ce4e944bdf" executionId="f26a8c9e-eab2-46de-acfa-2ab272ccac43" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="04c72603-433f-c689-28f1-8066c7e9abdc" executionId="19c9ea34-d0bb-4ce6-a0a8-d690c7520da2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
   </TestEntries>
   <TestLists>
     <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
@@ -199,13 +199,14 @@ Sản phẩm: Test.allTheThings() T-Shirt (Red) | Giá: $15.99</StdOut>
       <StdOut>NUnit Adapter 5.0.0.0: Test execution started&#xD;
 Running all tests in C:\Users\Admin\Downloads\SOF3091_LAB1_NHOM4_SD22301\FirstTest\bin\Debug\net10.0\FirstTest.dll&#xD;
    NUnit3TestExecutor discovered 27 of 27 NUnit test cases using Current Discovery mode, Non-Explicit run&#xD;
-2026-11-29 13:52:58.057 [INFO] [T13] BAT DAU: ThemNhieuSanPhamVaoGio_HienThiDungSoLuongVaGia | Browser=chrome Headless=True SessionId=042e11669eafc55a9437af6de0cfa930&#xD;
-2026-11-29 13:52:58.058 [INFO] [T14] BAT DAU: CollectProducts_PrintsAndAssertsDetails | Browser=chrome Headless=True SessionId=f7588d4f0686b1bc448fc2bb8c869b72&#xD;
-2026-11-29 13:52:59.802 [INFO] [T16] BAT DAU: ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi("","Le","70000","Error: First Name is required") | Browser=chrome Headless=True SessionId=ce74da73ed308729f26c30ac0acbcac5&#xD;
-2026-11-29 13:53:02.423 [INFO] [T15] BAT DAU: PartC_JsAlert_AcceptAndAssertResult | Browser=chrome Headless=True SessionId=aee8e58a90919e7715e703340fb3c21d&#xD;
-2026-11-29 13:53:04.093 [INFO] [T13] KET QUA: OK - ThemNhieuSanPhamVaoGio_HienThiDungSoLuongVaGia&#xD;
-2026-11-29 13:53:04.106 [INFO] [T14] KET QUA: OK - CollectProducts_PrintsAndAssertsDetails&#xD;
-2026-11-29 13:53:04.329 [INFO] [T16] KET QUA: OK - ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi("","Le","70000","Error: First Name is required")&#xD;
+2026-11-30 09:27:08.059 [INFO] [T16] BAT DAU: PartC_JsAlert_AcceptAndAssertResult | Browser=chrome Headless=True SessionId=191c32c844e101330da4045e6a1d505d&#xD;
+2026-11-30 09:27:08.059 [INFO] [T17] BAT DAU: CollectProducts_PrintsAndAssertsDetails | Browser=chrome Headless=True SessionId=0cb5c4e8fca570ebfac4ad5688f4788d&#xD;
+2026-11-30 09:27:08.059 [INFO] [T14] BAT DAU: ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi("","Le","70000","Error: First Name is required") | Browser=chrome Headless=True SessionId=88218ae19a50fc1ae9a3bd489695ddf6&#xD;
+2026-11-30 09:27:10.473 [INFO] [T15] BAT DAU: ThemNhieuSanPhamVaoGio_HienThiDungSoLuongVaGia | Browser=chrome Headless=True SessionId=3209844c37b55b3443e74908bbf20983&#xD;
+2026-11-30 09:27:12.834 [INFO] [T17] KET QUA: OK - CollectProducts_PrintsAndAssertsDetails&#xD;
+2026-11-30 09:27:13.147 [INFO] [T16] KET QUA: OK - PartC_JsAlert_AcceptAndAssertResult&#xD;
+2026-11-30 09:27:13.246 [INFO] [T15] KET QUA: OK - ThemNhieuSanPhamVaoGio_HienThiDungSoLuongVaGia&#xD;
+2026-11-30 09:27:13.539 [INFO] [T14] KET QUA: OK - ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi("","Le","70000","Error: First Name is required")&#xD;
 Sản phẩm: Sauce Labs Backpack | Giá: $29.99&#xD;
 Sản phẩm: Sauce Labs Bike Light | Giá: $9.99&#xD;
 Sản phẩm: Sauce Labs Bolt T-Shirt | Giá: $15.99&#xD;
@@ -213,57 +214,56 @@ Sản phẩm: Sauce Labs Fleece Jacket | Giá: $49.99&#xD;
 Sản phẩm: Sauce Labs Onesie | Giá: $7.99&#xD;
 Sản phẩm: Test.allTheThings() T-Shirt (Red) | Giá: $15.99&#xD;
 &#xD;
-2026-11-29 13:53:06.773 [INFO] [T15] KET QUA: OK - PartC_JsAlert_AcceptAndAssertResult&#xD;
-2026-11-29 13:53:06.922 [INFO] [T14] BAT DAU: DangNhap_01_standard_user | Browser=chrome Headless=True SessionId=d86d90f198292a8a53205357d367f2e4&#xD;
-2026-11-29 13:53:06.963 [INFO] [T13] BAT DAU: ThemSanPhamVaoGio_SauceLabsBackpack_HienThiDungTrongGioHang | Browser=chrome Headless=True SessionId=35c3675c0ee5db569ba0e2bfa0667eb8&#xD;
-2026-11-29 13:53:11.195 [INFO] [T16] BAT DAU: ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi("An","","70000","Error: Last Name is required") | Browser=chrome Headless=True SessionId=4ff08de209e15394af703c9140fbafb0&#xD;
-2026-11-29 13:53:12.557 [INFO] [T14] KET QUA: OK - DangNhap_01_standard_user&#xD;
-2026-11-29 13:53:12.923 [INFO] [T13] KET QUA: OK - ThemSanPhamVaoGio_SauceLabsBackpack_HienThiDungTrongGioHang&#xD;
-2026-11-29 13:53:14.167 [INFO] [T15] BAT DAU: PartC_JsConfirm_DismissAndAssertResult | Browser=chrome Headless=True SessionId=621ec655cb428ee71a94777d4d4f4b5b&#xD;
-2026-11-29 13:53:14.634 [INFO] [T16] KET QUA: OK - ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi("An","","70000","Error: Last Name is required")&#xD;
-2026-11-29 13:53:17.481 [INFO] [T14] BAT DAU: DangNhap_02_problem_user | Browser=chrome Headless=True SessionId=79d35e6dc2020ea300bee939f74704ed&#xD;
-2026-11-29 13:53:18.521 [INFO] [T13] BAT DAU: XoaSanPhamKhoiGio_CapNhatBadgeVaDanhSach | Browser=chrome Headless=True SessionId=233c4c6275d2fc9338e2bd1f04a997c2&#xD;
-2026-11-29 13:53:19.367 [INFO] [T16] BAT DAU: ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi("An","Le","","Error: Postal Code is required") | Browser=chrome Headless=True SessionId=90e4848365da6adccca937b8173a6f63&#xD;
-2026-11-29 13:53:20.306 [INFO] [T15] KET QUA: OK - PartC_JsConfirm_DismissAndAssertResult&#xD;
-2026-11-29 13:53:21.584 [INFO] [T14] KET QUA: OK - DangNhap_02_problem_user&#xD;
-2026-11-29 13:53:21.924 [INFO] [T13] KET QUA: OK - XoaSanPhamKhoiGio_CapNhatBadgeVaDanhSach&#xD;
-2026-11-29 13:53:22.966 [INFO] [T16] KET QUA: OK - ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi("An","Le","","Error: Postal Code is required")&#xD;
-2026-11-29 13:53:27.000 [INFO] [T13] BAT DAU: Menu_DangXuat_QuayVeTrangDangNhap | Browser=chrome Headless=True SessionId=e01b58b143009a7775fc967e76a98aef&#xD;
-2026-11-29 13:53:27.000 [INFO] [T16] BAT DAU: ThanhToan_ThongTinHopLe_HoanTatDonHang | Browser=chrome Headless=True SessionId=8b7eb55e5c8ac07c1a9fd7d16fd3bbc4&#xD;
-2026-11-29 13:53:27.011 [INFO] [T14] BAT DAU: DangNhap_03_locked_out_user | Browser=chrome Headless=True SessionId=cbe0aa828d6769cfde9c893e6ade58ea&#xD;
-2026-11-29 13:53:27.014 [INFO] [T15] BAT DAU: PartC_JsPrompt_SendKeysAcceptAndAssertResult | Browser=chrome Headless=True SessionId=adfac356656473d43050f92c36f1c614&#xD;
-2026-11-29 13:53:30.336 [INFO] [T13] KET QUA: OK - Menu_DangXuat_QuayVeTrangDangNhap&#xD;
-2026-11-29 13:53:31.583 [INFO] [T14] KET QUA: OK - DangNhap_03_locked_out_user&#xD;
-2026-11-29 13:53:32.374 [INFO] [T15] KET QUA: OK - PartC_JsPrompt_SendKeysAcceptAndAssertResult&#xD;
-2026-11-29 13:53:35.062 [INFO] [T13] BAT DAU: SortProducts_PriceLowToHigh_PricesAreSortedAscending | Browser=chrome Headless=True SessionId=af64f5ab22491834e70c20e8b222b13e&#xD;
-2026-11-29 13:53:35.065 [INFO] [T14] BAT DAU: DangNhap_04_standard_user | Browser=chrome Headless=True SessionId=b9873675a6152f83379d7c6503035c07&#xD;
-2026-11-29 13:53:35.754 [INFO] [T15] BAT DAU: PartC_TinyMceIframe_WriteTextAndSwitchBack | Browser=chrome Headless=True SessionId=49176d9d3a3e8b10ee6767fb6d66967b&#xD;
-2026-11-29 13:53:38.375 [INFO] [T14] KET QUA: OK - DangNhap_04_standard_user&#xD;
-2026-11-29 13:53:38.787 [INFO] [T13] KET QUA: OK - SortProducts_PriceLowToHigh_PricesAreSortedAscending&#xD;
+2026-11-30 09:27:18.145 [INFO] [T15] BAT DAU: ThemSanPhamVaoGio_SauceLabsBackpack_HienThiDungTrongGioHang | Browser=chrome Headless=True SessionId=05ac1524a807b92438faff2c92e3914a&#xD;
+2026-11-30 09:27:18.149 [INFO] [T14] BAT DAU: ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi("An","","70000","Error: Last Name is required") | Browser=chrome Headless=True SessionId=55178a1440f7041a36dbedc66ff7eda6&#xD;
+2026-11-30 09:27:18.175 [INFO] [T16] BAT DAU: PartC_JsConfirm_DismissAndAssertResult | Browser=chrome Headless=True SessionId=6ddfe63286e6013a61fbd6565d1b12f5&#xD;
+2026-11-30 09:27:18.202 [INFO] [T17] BAT DAU: DangNhap_01_standard_user | Browser=chrome Headless=True SessionId=39c3575e77b87a8417b0244b89d2dbd7&#xD;
+2026-11-30 09:27:23.452 [INFO] [T16] KET QUA: OK - PartC_JsConfirm_DismissAndAssertResult&#xD;
+2026-11-30 09:27:23.508 [INFO] [T17] KET QUA: OK - DangNhap_01_standard_user&#xD;
+2026-11-30 09:27:23.712 [INFO] [T15] KET QUA: OK - ThemSanPhamVaoGio_SauceLabsBackpack_HienThiDungTrongGioHang&#xD;
+2026-11-30 09:27:25.359 [INFO] [T14] KET QUA: OK - ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi("An","","70000","Error: Last Name is required")&#xD;
+2026-11-30 09:27:28.158 [INFO] [T17] BAT DAU: DangNhap_02_problem_user | Browser=chrome Headless=True SessionId=e5e2876122c6463a9112197bfd252730&#xD;
+2026-11-30 09:27:28.160 [INFO] [T16] BAT DAU: PartC_JsPrompt_SendKeysAcceptAndAssertResult | Browser=chrome Headless=True SessionId=abe55d5b232864b191f930e8ce48e9a2&#xD;
+2026-11-30 09:27:28.300 [INFO] [T15] BAT DAU: XoaSanPhamKhoiGio_CapNhatBadgeVaDanhSach | Browser=chrome Headless=True SessionId=5bcc69ab5be6e89e7c050cdfe3b06267&#xD;
+2026-11-30 09:27:29.760 [INFO] [T14] BAT DAU: ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi("An","Le","","Error: Postal Code is required") | Browser=chrome Headless=True SessionId=5d054ff5dec5c8332246e3a6a42fcece&#xD;
+2026-11-30 09:27:33.972 [INFO] [T17] KET QUA: OK - DangNhap_02_problem_user&#xD;
+2026-11-30 09:27:34.084 [INFO] [T16] KET QUA: OK - PartC_JsPrompt_SendKeysAcceptAndAssertResult&#xD;
+2026-11-30 09:27:34.402 [INFO] [T15] KET QUA: OK - XoaSanPhamKhoiGio_CapNhatBadgeVaDanhSach&#xD;
+2026-11-30 09:27:35.211 [INFO] [T14] KET QUA: OK - ThanhToan_ThieuThongTinBatBuoc_HienThiThongBaoLoi("An","Le","","Error: Postal Code is required")&#xD;
+2026-11-30 09:27:38.807 [INFO] [T16] BAT DAU: PartC_TinyMceIframe_WriteTextAndSwitchBack | Browser=chrome Headless=True SessionId=ff5085f745dae6f9c1d5f54b2933f7f8&#xD;
+2026-11-30 09:27:39.088 [INFO] [T15] BAT DAU: Menu_DangXuat_QuayVeTrangDangNhap | Browser=chrome Headless=True SessionId=9699b3d1d39ec6ab1c58bb15640be3b1&#xD;
+2026-11-30 09:27:39.187 [INFO] [T17] BAT DAU: DangNhap_03_locked_out_user | Browser=chrome Headless=True SessionId=1381d3099577c06387bd8e2556876cea&#xD;
+2026-11-30 09:27:39.228 [INFO] [T14] BAT DAU: ThanhToan_ThongTinHopLe_HoanTatDonHang | Browser=chrome Headless=True SessionId=293b10d8ecc163c985465be6a1521870&#xD;
+2026-11-30 09:27:44.200 [INFO] [T17] KET QUA: OK - DangNhap_03_locked_out_user&#xD;
+2026-11-30 09:27:44.318 [INFO] [T15] KET QUA: OK - Menu_DangXuat_QuayVeTrangDangNhap&#xD;
+2026-11-30 09:27:47.875 [INFO] [T17] BAT DAU: DangNhap_04_standard_user | Browser=chrome Headless=True SessionId=1ce8a6648a65c1ac4d4952121de73e1a&#xD;
+2026-11-30 09:27:49.221 [INFO] [T15] BAT DAU: SortProducts_PriceLowToHigh_PricesAreSortedAscending | Browser=chrome Headless=True SessionId=c00ebd56bf6eb2c2065ca0bc7db067c1&#xD;
+2026-11-30 09:27:50.156 [INFO] [T16] KET QUA: OK - PartC_TinyMceIframe_WriteTextAndSwitchBack&#xD;
+2026-11-30 09:27:50.168 [INFO] [T17] KET QUA: OK - DangNhap_04_standard_user&#xD;
+2026-11-30 09:27:51.112 [INFO] [T15] KET QUA: OK - SortProducts_PriceLowToHigh_PricesAreSortedAscending&#xD;
 Danh sách giá sau khi sắp xếp Low to High: 7.99, 9.99, 15.99, 15.99, 29.99, 49.99&#xD;
 &#xD;
-2026-11-29 13:53:40.453 [INFO] [T16] KET QUA: OK - ThanhToan_ThongTinHopLe_HoanTatDonHang&#xD;
-2026-11-29 13:53:42.308 [INFO] [T14] BAT DAU: DangNhap_05_user_khong_ton_tai | Browser=chrome Headless=True SessionId=a6dfcbeea4d70e232956faf2a662b4ba&#xD;
-2026-11-29 13:53:42.330 [INFO] [T13] BAT DAU: OpenExampleSite_TitleIsCorrect | Browser=chrome Headless=True SessionId=011d2a7d78f965b390d197edc5959b07&#xD;
-2026-11-29 13:53:42.818 [INFO] [T13] KET QUA: OK - OpenExampleSite_TitleIsCorrect&#xD;
-2026-11-29 13:53:43.579 [INFO] [T15] KET QUA: OK - PartC_TinyMceIframe_WriteTextAndSwitchBack&#xD;
+2026-11-30 09:27:53.601 [INFO] [T16] BAT DAU: OpenExampleSite_TitleIsCorrect | Browser=chrome Headless=True SessionId=a02ae087ef904c03ebe4ca99eac0012b&#xD;
+2026-11-30 09:27:54.240 [INFO] [T17] BAT DAU: DangNhap_05_user_khong_ton_tai | Browser=chrome Headless=True SessionId=cbc77f4d925ab9943e1a9c646261b62c&#xD;
+2026-11-30 09:27:54.773 [INFO] [T15] BAT DAU: PartA_CoWait_Pass | Browser=chrome Headless=True SessionId=20c07f0fbb580c6ac05abbf623942fd6&#xD;
+2026-11-30 09:27:55.823 [INFO] [T16] KET QUA: OK - OpenExampleSite_TitleIsCorrect&#xD;
+2026-11-30 09:27:58.589 [INFO] [T17] KET QUA: OK - DangNhap_05_user_khong_ton_tai&#xD;
 Tiêu đề trang: Example Domain&#xD;
 &#xD;
-2026-11-29 13:53:45.175 [INFO] [T14] KET QUA: OK - DangNhap_05_user_khong_ton_tai&#xD;
-2026-11-29 13:53:45.968 [INFO] [T16] BAT DAU: PartA_CoWait_Pass | Browser=chrome Headless=True SessionId=934dfa27d7c5cbee65161839b09e73b8&#xD;
-2026-11-29 13:53:47.715 [INFO] [T14] BAT DAU: DangNhap_06_Rong | Browser=chrome Headless=True SessionId=8034bae9844f8a2e0e391b0614dca392&#xD;
-2026-11-29 13:53:51.025 [INFO] [T14] KET QUA: OK - DangNhap_06_Rong&#xD;
-2026-11-29 13:53:52.629 [INFO] [T14] BAT DAU: DangNhap_07_standard_user | Browser=chrome Headless=True SessionId=7b5c0a394aa8b167c255a33dba5d73bf&#xD;
-2026-11-29 13:53:53.745 [INFO] [T14] KET QUA: OK - DangNhap_07_standard_user&#xD;
-2026-11-29 13:53:55.889 [INFO] [T14] BAT DAU: DangNhap_08_Rong | Browser=chrome Headless=True SessionId=009e48c5fb6a983ed188a5964109ac4c&#xD;
-2026-11-29 13:53:56.959 [INFO] [T16] KET QUA: OK - PartA_CoWait_Pass&#xD;
-2026-11-29 13:53:57.043 [INFO] [T14] KET QUA: OK - DangNhap_08_Rong&#xD;
-2026-11-29 13:53:59.646 [INFO] [T14] BAT DAU: DangNhap_09__standard_user_ | Browser=chrome Headless=True SessionId=f28ef47ba89b07c120dee0ab44785b43&#xD;
-2026-11-29 13:54:02.201 [INFO] [T14] KET QUA: OK - DangNhap_09__standard_user_&#xD;
-2026-11-29 13:54:03.751 [INFO] [T14] BAT DAU: DangNhap_10__OR_1_1_ | Browser=chrome Headless=True SessionId=377e880c289c2714d45910b5f423e8b6&#xD;
-2026-11-29 13:54:06.681 [INFO] [T14] KET QUA: OK - DangNhap_10__OR_1_1_&#xD;
-2026-11-29 13:54:08.657 [INFO] [T14] BAT DAU: DangNhap_11_visual_user | Browser=chrome Headless=True SessionId=58ad7d8498f536b770f64cb590a9efb0&#xD;
-2026-11-29 13:54:10.508 [INFO] [T14] KET QUA: OK - DangNhap_11_visual_user&#xD;
+2026-11-30 09:27:59.892 [INFO] [T14] KET QUA: OK - ThanhToan_ThongTinHopLe_HoanTatDonHang&#xD;
+2026-11-30 09:28:01.632 [INFO] [T17] BAT DAU: DangNhap_06_Rong | Browser=chrome Headless=True SessionId=ad65846ff47b3eb9f982fedd243ae930&#xD;
+2026-11-30 09:28:03.019 [INFO] [T17] KET QUA: OK - DangNhap_06_Rong&#xD;
+2026-11-30 09:28:04.541 [INFO] [T17] BAT DAU: DangNhap_07_standard_user | Browser=chrome Headless=True SessionId=4fcbdcbaa4d6fe298d1a7e228206eb42&#xD;
+2026-11-30 09:28:04.560 [INFO] [T15] KET QUA: OK - PartA_CoWait_Pass&#xD;
+2026-11-30 09:28:05.671 [INFO] [T17] KET QUA: OK - DangNhap_07_standard_user&#xD;
+2026-11-30 09:28:08.822 [INFO] [T17] BAT DAU: DangNhap_08_Rong | Browser=chrome Headless=True SessionId=c24d9dccb6527ebcd6988095856154a3&#xD;
+2026-11-30 09:28:09.977 [INFO] [T17] KET QUA: OK - DangNhap_08_Rong&#xD;
+2026-11-30 09:28:11.523 [INFO] [T17] BAT DAU: DangNhap_09__standard_user_ | Browser=chrome Headless=True SessionId=cf58cbf7fe02657122fcb92336b23db1&#xD;
+2026-11-30 09:28:13.485 [INFO] [T17] KET QUA: OK - DangNhap_09__standard_user_&#xD;
+2026-11-30 09:28:14.984 [INFO] [T17] BAT DAU: DangNhap_10__OR_1_1_ | Browser=chrome Headless=True SessionId=c360a5f2a9843bf96edda5df8f07ce79&#xD;
+2026-11-30 09:28:16.179 [INFO] [T17] KET QUA: OK - DangNhap_10__OR_1_1_&#xD;
+2026-11-30 09:28:18.408 [INFO] [T17] BAT DAU: DangNhap_11_visual_user | Browser=chrome Headless=True SessionId=1bae8df4f1a8674a60ecc91a6ce88749&#xD;
+2026-11-30 09:28:19.581 [INFO] [T17] KET QUA: OK - DangNhap_11_visual_user&#xD;
 NUnit Adapter 5.0.0.0: Test execution complete&#xD;
 </StdOut>
     </Output>

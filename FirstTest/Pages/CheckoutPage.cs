@@ -26,28 +26,41 @@ public class CheckoutPage : BasePage
     /// </summary>
     public CheckoutPage NhapThongTin(string firstName, string lastName, string postalCode)
     {
-        var first = Tim(truongFirstName);
-        first.Clear();
-        if (!string.IsNullOrEmpty(firstName))
-        {
-            first.SendKeys(firstName);
-        }
+        wait.Until(d => d.Url.Contains("checkout-step-one.html"));
 
-        var last = Tim(truongLastName);
-        last.Clear();
-        if (!string.IsNullOrEmpty(lastName))
-        {
-            last.SendKeys(lastName);
-        }
-
-        var zip = Tim(truongPostalCode);
-        zip.Clear();
-        if (!string.IsNullOrEmpty(postalCode))
-        {
-            zip.SendKeys(postalCode);
-        }
+        NhapGiaTri(truongFirstName, firstName);
+        NhapGiaTri(truongLastName, lastName);
+        NhapGiaTri(truongPostalCode, postalCode);
 
         return this;
+    }
+
+    private void NhapGiaTri(By locator, string value)
+    {
+        if (string.IsNullOrEmpty(value))
+        {
+            return;
+        }
+
+        wait.Until(d =>
+        {
+            var element = d.FindElement(locator);
+            if (!element.Displayed || !element.Enabled)
+            {
+                return false;
+            }
+
+            if (element.GetAttribute("value") == value)
+            {
+                return true;
+            }
+
+            element.Click();
+            element.SendKeys(Keys.Control + "a");
+            element.SendKeys(Keys.Backspace);
+            element.SendKeys(value);
+            return element.GetAttribute("value") == value;
+        });
     }
 
     /// <summary>
