@@ -20,6 +20,6 @@ public class Tests : BaseTest
         string title = examplePage.LayTieuDeTrang();
         TestContext.Out.WriteLine("Tiêu đề trang: " + title);
 
-        Assert.That(title, Is.EqualTo("Sai Co Tinh De Chung Minh CI Do"));
+        Assert.That(title, Is.EqualTo("Example Domain"));
     }
 }
