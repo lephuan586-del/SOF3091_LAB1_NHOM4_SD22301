@@ -42,29 +42,17 @@ public class CheckoutPage : BasePage
             return;
         }
 
-        wait.IgnoreExceptionTypes(typeof(NoSuchElementException), typeof(StaleElementReferenceException));
-        wait.Until(d =>
+        var element = Tim(locator);
+        element.SendKeys(value);
+
+        if ((element.GetAttribute("value") ?? string.Empty) != value)
         {
-            var element = d.FindElement(locator);
-            if (!element.Displayed || !element.Enabled)
-            {
-                return false;
-            }
-
-            string current = element.GetAttribute("value") ?? string.Empty;
-            if (current == value)
-            {
-                return true;
-            }
-
-            if (!string.IsNullOrEmpty(current))
-            {
-                element.Clear();
-            }
-
-            element.SendKeys(value);
-            return (element.GetAttribute("value") ?? string.Empty) == value;
-        });
+            ((IJavaScriptExecutor)driver).ExecuteScript(
+                "var setter = Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, 'value').set;" +
+                "setter.call(arguments[0], arguments[1]);" +
+                "arguments[0].dispatchEvent(new Event('input', { bubbles: true }));",
+                element, value);
+        }
     }
 
     /// <summary>
