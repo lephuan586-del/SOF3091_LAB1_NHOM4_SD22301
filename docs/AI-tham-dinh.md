@@ -42,6 +42,10 @@ Chi tiết bằng chứng xem tại [`docs/lab7/E-ai-lam-sai.md`](lab7/E-ai-lam-
 
 ---
 
-## 4. Thẩm định README
+## 4. Thẩm định README (3 tiêu chí)
 
-*(Sẽ được cập nhật ở Bước 6 sau khi hoàn thành `README.md` và kiểm chứng toàn bộ lệnh chạy trên thư mục clone mới.)*
+1. **Có bịa tính năng không:** Đã đối chiếu từng mục trong `README.md` với mã nguồn thực tế (`FirstTest.csproj`, `Config/appsettings.json`, `Tests/`, `.github/workflows/tests.yml`):
+   - Phiên bản `.NET 10`, `Selenium.WebDriver 4.52.0`, `NUnit 4.3.2`, `NUnit3TestAdapter 5.0.0`, `Microsoft.NET.Test.Sdk 17.14.0`, `Microsoft.Extensions.Configuration.* 11.0.0` khớp 100% `FirstTest.csproj`.
+   - Tổng số `27` ca thực thi (`14` ca sinh từ dữ liệu) khớp đúng kết quả `dotnet test --list-tests`.
+2. **Các lệnh trong README có chạy đúng không:** Đã kiểm chứng toàn bộ các lệnh (`git clone`, `dotnet restore`, `dotnet build`, `dotnet test`, `--filter "TestCategory=Smoke"`, `--settings sequential.runsettings`, xuất `.trx` và `trxlog2html`) trên thư mục clone mới hoàn toàn trong `$env:TEMP\readme-verify`.
+3. **Giọng văn có phóng đại không:** Đã rà soát toàn bộ `README.md`, loại bỏ các tính từ phóng đại (như "hoàn hảo", "mạnh mẽ nhất", "toàn diện tuyệt đối"), giữ giọng mô tả kỹ thuật trung thực và ngắn gọn.
